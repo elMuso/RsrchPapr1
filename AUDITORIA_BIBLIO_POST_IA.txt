@@ -1,0 +1,304 @@
+================================================================================
+CORPUS DE VERIFICACIÓN MANUAL: BIBLIOGRAFÍA POST-IA (n=100)
+================================================================================
+
+[001] ORIGEN: puntocero46.json
+      REF: Albó, X. (s.f.). Interculturalismo. CIPCA.
+----------------------------------------
+[002] ORIGEN: puntocero46.json
+      REF: Albó, X. (2006). Ciudadanía étnico cultural en Bolivia. En M. T. Zegada, I. Farah y X. Albó. Ciudadanías en Bolivia. (pp. 137-248). Corte Nacional Electoral.
+----------------------------------------
+[003] ORIGEN: busq57.json
+      REF: Contraloría General del Estado (CGE). (2012). Informe de auditoría ambiental del Río Rocha, Cochabamba.
+----------------------------------------
+[004] ORIGEN: puntocero50.json
+      REF: Taller de Producción de Mensajes. (2022). Lenguaje audiovisual. En: https://www.academia. edu/10324959/Tpm\lenguaje\audiovisual
+----------------------------------------
+[005] ORIGEN: upal_13.json
+      REF: Ministerio de Salud y Deportes del Estado Plurinacional de Bolivia. (2021j). Auza: nuestra prioridad son personas que no se han vacunado, habilitamos cuarta dosis para ciertos grupos etarios. Disponible en: https://www.minsalud.gob.bo/6538-auza-nuestra-prioridadson-personas-que-no-se-han-vacunado-habilitamos-cuarta-dosis-para-ciertos-gruposetarios#:~:text=Auza%20remarc%C3%B3%20que%20se%20autoriz%C3%B3,dosis%20 con%20la%20vacuna%20AstraZeneca (Fecha de consulta 09 de mayo de 2022)
+----------------------------------------
+[006] ORIGEN: puntocero49.json
+      REF: Alva, C. (2022). Liderazgo en la negociación y manejo de conflictos para una organización. Ciencia Latina, 4692. Obtenido de https://ciencialatina.org/index.php/cienciala/article/ view/2222
+----------------------------------------
+[007] ORIGEN: busq54.json
+      REF: Comisión Económica para América Latina y el Caribe (CEPAL). (2020b). América Latina y el Caribe ante la pandemia del CO VID-19: Efectos económicos y sociales. Informe Especial COVID—19, No. 1. Santiago de Chile: CEPAL.
+----------------------------------------
+[008] ORIGEN: upal_17.json
+      REF: Fiengo, Y., & Young, A. (2023). Factores socioeconómicos que influyeron en el proceso enseñanza-aprendizaje virtual en el CRU Colón en 2020. Revista Colón Ciencias, Tecnología y Negocio, 10 (1). Recuperado el 02 de 01 de 2025 de: http://portal. amelica.org/ameli/journal/215/2153852004/
+----------------------------------------
+[009] ORIGEN: upal_14.json
+      REF: Comisión Interamericana de Derechos Humanos. (2022). Recuperado el 09 de 09 de 2022, de https:// www.cidh.oas.org/ninez/pdf%20fi les/Declaraci%C3%B3n%20de%20los%20Derechos%20del%20 Ni%C3%B1o.pdf
+----------------------------------------
+[010] ORIGEN: puntocero48.json
+      REF: Ciapuscio, G. y Kuguel, I. (2002). Hacia una tipología del discurso especializado: aspectos teóricos y aplicados. En J. García Palacios y M. T. Fuentes (Ed.), Entre la terminología, el texto y la traducción (pp. 37-73). Almar.
+----------------------------------------
+[011] ORIGEN: upal_17.json
+      REF: Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura – UNESCO. (2024). ¿Por qué la UNESCO considera importante la innovación digital en la educación? Recuperado el 14 de 02 de 2025, del portal web de UNESCO: https://www.unesco.org/es/digital-education/need-know.
+----------------------------------------
+[012] ORIGEN: busq57.json
+      REF: López Carlos (2018). Lagunas de Oxidación de la Antigua y Colapsada PTAR de Albarrancho[Fotografía]. Periódico Los Tiempos. https://www. lostiempos. com/actualidad/cochabamba/20180727/cochabamba-punto- perder-fondos-albarrancho
+----------------------------------------
+[013] ORIGEN: puntocero48.json
+      REF: Furman, M., Jarvis, D., Luzuriaga, M. y de Podestá, M. E. (2019). Aprender ciencias en el Jardín de Infantes. Aique.
+----------------------------------------
+[014] ORIGEN: puntocero49.json
+      REF: Heyman, R. (1999). ¿Por qué no lo dijo antes? Granica.
+----------------------------------------
+[015] ORIGEN: busq54.json
+      REF: Elgin, C., Basbug, G., & Yalaman, A. (2020).Economic policy responses to a pandemic: Developing the COVID—19 economic stimulus index. COVID Economics: Vetted and Real-Time Papers (3).
+----------------------------------------
+[016] ORIGEN: puntocero47.json
+      REF: Lippmann, W. (1997). Public opinion. Transaction Publishers.
+----------------------------------------
+[017] ORIGEN: upal_17.json
+      REF: González Vidal, Inés María. (2021). Influencia de las TIC en el rendimiento escolar de estudiantes vulnerables. Revista Iberoamericana de Educación a Distancia, 24(1), 351-373. Recuperado el 05 de febrero de 2025, de: https://www.redalyc.org/journal/3314/331464460017/html/
+----------------------------------------
+[018] ORIGEN: puntocero46.json
+      REF: UNESCO (2009). Informe mundial de la UNESCO: Invertir en la diversidad cultural y el diálogo intercultural. UNESCO, http://unesdoc.unesco.org.
+----------------------------------------
+[019] ORIGEN: puntocero51.json
+      REF: Peña-Fernández, S., Larrondo-Ureta, A. y Morales-i-Gras, J. (2022). Información de actualidad en TikTok. Viralidad y entretenimiento para nativos digitales. Profesional de la información, 31. https://doi.org/10.3145/epi.2022.ene.06
+----------------------------------------
+[020] ORIGEN: puntocero51.json
+      REF: Cajas-Villagómez, C. A. (2024). Tiktok y salud mental: análisis de la recepción mediática en los constructos identitarios de los jóvenes de Quito-Ecuador. [Tesis de grado, Universidad Politécnica Salesiana]. https://dspace.ups.edu.ec/handle/123456789/28907
+----------------------------------------
+[021] ORIGEN: puntocero50.json
+      REF: GCG GLOBAL. (2022). Composición fotográfi ca. En: https://edu.gcfglobal.org/es/curso-defotografia-digital/composicion-fotografica/1/#
+----------------------------------------
+[022] ORIGEN: puntocero46.json
+      REF: Tubino, F. (2012). Formación universitaria para el desarrollo humano abierto a la diversidad. En F. Tubino y K- Mansilla (ed.). Universidad e interculturalidad. Desafíos para América Latina. (pp. 107-124). Universidad Católica del Perú.
+----------------------------------------
+[023] ORIGEN: puntocero46.json
+      REF: Tapia, L. (2002). La condición multisocietal. Multiculturalidad, pluralismo, modernidad. Muela del Diablo.
+----------------------------------------
+[024] ORIGEN: puntocero46.json
+      REF: Cortina, A. (2005). Democracia, ciudadanía y los límites de la convivencia. Recuperado el 6 de diciembre de 2020 de http://berlin.cervantes.es/FichasCultura/Ficha31803\57\1.htm
+----------------------------------------
+[025] ORIGEN: upal_13.json
+      REF: Correo del Sur. Sucre: Amplían a quince los puntos de vacunación. (2021) [Internet]. 08 de julio de 2021. [Citado el 04 de agosto de 2021]. Disponible en: https://correodelsur. com/local/20210708\sucre-amplian-a-quince-los-puntos-de-vacunacion.html (Fecha de consulta 04 de agosto de 2022)
+----------------------------------------
+[026] ORIGEN: puntocero47.json
+      REF: Salinas Ressini, D. F. (2011). Los medios de comunicación, los ideales de belleza y la manifestación de anorexia. Punto Cero, 16(23), 18-24.
+----------------------------------------
+[027] ORIGEN: puntocero47.json
+      REF: Durán, R., Gómez, A., & Sánchez, M. E. (2017). Guía didáctica para la elaboración de trabajos académicos.
+----------------------------------------
+[028] ORIGEN: upal_18.json
+      REF: Thompson, R. A. (1994). Emotion regulation: A theme in search of definition. Monographs of the Society for Research in Child Development, 59(2/3), 25–52, 250–283. https://doi.org/10.2307/1166137
+----------------------------------------
+[029] ORIGEN: puntocero50.json
+      REF: Prado, J. (2011). El Laboratorio de Tel evisión como espacio didáctico Manual para usuarios. Universidad de Guadalajara. México. En: https://cuci.udg.mx/sites/default/files/ adjuntos/manual\de\television.pdf
+----------------------------------------
+[030] ORIGEN: puntocero50.json
+      REF: Osvaldo Vargas. 2023. Comunicación personal. 4 de abril.
+----------------------------------------
+[031] ORIGEN: upal_16.json
+      REF: Sandoval, D. B., Reyes, R. T., & Oyarzún, G. M. (2019). Mecanismos de los efectos nocivos para la salud de la contaminación atmosférica proveniente de incendios forestales. 35(1), 49-57. doi:http://dx.doi.org/10.4067/S0717-73482019000100049
+----------------------------------------
+[032] ORIGEN: busq54.json
+      REF: Flaxman, S., Mishra, S., & Gandy, A. (2020). Reporte 13: Estimación del número de infecciones y el impacto de las intervenciones no farmacéuticas para COVlD—19 en 11 países europeos. Imperial College London.
+----------------------------------------
+[033] ORIGEN: busq54.json
+      REF: Fornaro, L., & Wolf, M. (2020). COVID—19 coronavirus and macroeconomic policy. Technical Report, CEPR.
+----------------------------------------
+[034] ORIGEN: busq55.json
+      REF: Urteaga, E., & Eizagirre, A. (Enero-Junio de 2013). La construcción social del riesgo. EMPIRIA. Revista de Metodología de las Ciencias Sociales (25), 147-170. Recuperado de https://www.redalyc.org/pdf/2971/297125768006.pdf
+----------------------------------------
+[035] ORIGEN: puntocero51.json
+      REF: Kress, G., y Van Leeuwen, T. (2001). Discurso multimodal: los modos y medios de comunicación contemporáneos. Arnold.
+----------------------------------------
+[036] ORIGEN: upal_17.json
+      REF: Villaescusa, I. (2022). La accesibilidad, una clave para la inclusión educativa. Journal of Neuroeducation, 3(1), 90-98. Recuperado el 16 de 02 de 2025: https://dialnet.unirioja.es/servlet/articulo?codigo=8520289
+----------------------------------------
+[037] ORIGEN: upal_14.json
+      REF: Ayala Perrogon, C. (2017). El interes superior del niño, niña y adolescente. Santa Cruz, Bolivia.
+----------------------------------------
+[038] ORIGEN: busq57.json
+      REF: Referencias Bibliográficas
+----------------------------------------
+[039] ORIGEN: upal_16.json
+      REF: Bolaños Morera, P., & Chacón Araya, C. (2017). Intoxicacion por monoxido de carbono. Medicina Legal de Costa Rica, 34(1), 137 - 146. Obtenido de https://www.scielo.sa.cr/ scielo.php?script=sci\arttext&pid=S1409-00152017000100137#B7
+----------------------------------------
+[040] ORIGEN: upal_15.json
+      REF: Ministerio de Salud de Estado Plurinacional de Bolivia. (2018). Recuperado el 29 de 06 de 2022, de Boletín de Vigilancia Epidemiológica: https://snis.minsalud.gob.bo/publicaciones/ category/98-vigilancia-epidemiologica
+----------------------------------------
+[041] ORIGEN: puntocero47.json
+      REF: Torres, A. (2018). El ideal de belleza femenino en Instagram: Una reflexión personal desde la ilustración. https://riunet.upv.es/handle/10251/110150
+----------------------------------------
+[042] ORIGEN: busq54.json
+      REF: Fondo Monetario Internacional (FMI). (2018). Shadow economies around the world: What did we learn over the last 20 years? International Monetary Fund working papers, African Department.
+----------------------------------------
+[043] ORIGEN: puntocero46.json
+      REF: Honneth, A. (2006). Redistribución como reconocimiento. Respuesta a Nancy Fraser. En A. Honneth y N. Fraser. ¿Redistribución o reconocimiento? Un debate político-filosófico. (pp. 89- 148). Morata.
+----------------------------------------
+[044] ORIGEN: upal_15.json
+      REF: Asociación Española de Pediatria. (2018). Recuperado el 01 de 07 de 2022, de tetanos: https:// vacunasaep.org/profesionales/enfermedades/tetanos
+----------------------------------------
+[045] ORIGEN: busq54.json
+      REF: Nuguer, V., y Powell, A. (2020). Informe macroeconómico de América Latina y el Caribe 2020. Banco Interamericano de Desarrollo.
+----------------------------------------
+[046] ORIGEN: puntocero46.json
+      REF: García-Peter, S. y Villavicencio-Miranda, L. (2016). Alcances y límites del multiculturalismo liberal desde un enfoque de género interseccional. Convergencia. Revista de ciencias sociales, 72 (Septiembre-Diciembre), 13-38.
+----------------------------------------
+[047] ORIGEN: busq57.json
+      REF: Ministerio de Medio Ambiente y Agua (MMAyA). (2014). Plan maestro metropolitano de agua potable y saneamiento, Cochabamba.
+----------------------------------------
+[048] ORIGEN: puntocero48.json
+      REF: López, N. (director). (2018). Detective de animales [serie audiovisual]. Caramba.
+----------------------------------------
+[049] ORIGEN: upal_15.json
+      REF: Rojas, J. E. (2006). Ética, poder y subjetividad en las sociedades de la información. (C. d. Social, Ed.) Punto Cero N° 13.
+----------------------------------------
+[050] ORIGEN: puntocero46.json
+      REF: Lobatón, R. (2015). La dimensión intercultural de la ciudadanía. Fundamentación de un modelo crítico constructivo de formación docente para la especialidad de formación ciudadana intercultural en Bolivia. Verbo Divino.
+----------------------------------------
+[051] ORIGEN: busq57.json
+      REF: Cotari Cristina (2024). Nueva Planta de Tratamiento de Aguas Residuales de Albarrancho[Fotografía]. Periódico Los Tiempos. https://www. lostiempos. com/actualidad/cochabamba/20240718/albarrancho-aun-no- trata-adecuadamente-aguas-servidas-que-descarga-al
+----------------------------------------
+[052] ORIGEN: puntocero51.json
+      REF: Castells, M. (2012). Redes de indignación y esperanza. Alianza Editorial.
+----------------------------------------
+[053] ORIGEN: upal_14.json
+      REF: Ravetllat Ballesté, I., & Pinochet Olave, R. (2015). El interés superior del niño en el marco de la convención internacional sobre los derechos del niño y su confi guración en el derecho civil chileno. Revista Chilena de Derecho, 903-934.
+----------------------------------------
+[054] ORIGEN: busq58.json
+      REF: Svampa, M. (2019). Las fronteras del neoextractivismo en América Latina: Conflictos socioambientales, giro ecoterritorial y nuevas dependencias. Editorial de la Universidad de Bielefeld.
+----------------------------------------
+[055] ORIGEN: puntocero48.json
+      REF: Sabich, M. A. (2019). El relato infantil ficcional televisivo [tesis de maestría, Universidad de Buenos Aires]. https://repositorio.sociales.uba.ar/items/show/1176
+----------------------------------------
+[056] ORIGEN: busq56.json
+      REF: Luzardo, A., Jesús, D. D., & Pérez, M. (2017). Orange Economy: Innovations you may not know were from Latin America and the Caribbean. IDB Publications. https://doi.org/10.18235/0006354
+----------------------------------------
+[057] ORIGEN: upal_16.json
+      REF: Ministerio de Medio Ambiente y Agua. (s.f.). Informe Nacional de Calidad del Aire de Bolivia, Gestiones 2019, 2020 y 2021. Obtenido de http://snia.mmaya.gob.bo/web/ modulos/PNGCA/publicaciones/items/15052023/CALIDAD%20DEL%20AIRE%20 fi nal%20impreso.pdf
+----------------------------------------
+[058] ORIGEN: busq58.json
+      REF: Banco Mundial. (2022). Bolivia: Revisión del gasto público - Sostenibilidad y calidad del gasto. Grupo del Banco Mundial.
+----------------------------------------
+[059] ORIGEN: puntocero49.json
+      REF: Tessi, M. (2013). Comunicación Interna en la práctica. Granica.
+----------------------------------------
+[060] ORIGEN: busq56.json
+      REF: United Nations. (2020). Policy Brief: The Impact of COVID-19 on Women. Available online at https://unsdg.un.org/sites/default/files/2020-04/ Policy-Brief-on-COVID-Impact-on-Women.pdf
+----------------------------------------
+[061] ORIGEN: puntocero47.json
+      REF: Umberto Eco. (2010). Historia de la belleza. https://tallerdelaspalabrasblog.files.wordpress. com/2016/04/eco-umberto-historia-de-la-belleza.pdf
+----------------------------------------
+[062] ORIGEN: puntocero48.json
+      REF: Verón, E. (1998). La semiosis social. Fragmentos de una teoría de la discursividad. Gedisa.
+----------------------------------------
+[063] ORIGEN: puntocero48.json
+      REF: Tosi, C. (2018). Escritos para enseñar. Los libros de texto en el aula. Paidós.
+----------------------------------------
+[064] ORIGEN: busq55.json
+      REF: Alvater, E. (1976) Estado y Capitalismo Notas sobre algunos problemas de intervención estatal, Cuadernos Políticos (9), 9—30
+----------------------------------------
+[065] ORIGEN: busq55.json
+      REF: Luna García,J.E.,& TorresTovar,M. (1deDiciembrede2020).2020:Pandemia por Covid—19 y mundo del trabajo: una mirada desde los sectores subalternos. Laboreal [Online], 16(2). doi:httpsz//doi.org/10.4000/laboreal.17427
+----------------------------------------
+[066] ORIGEN: puntocero46.json
+      REF: Fraser, N. (2006). La justicia social en la era de la política de la identidad: Redistribución, reconocimiento y participación. En A. Honneth y N. Fraser. ¿Redistribución o reconocimiento? Un debate político-filosófico. (pp. 13-88). Morata.
+----------------------------------------
+[067] ORIGEN: busq54.json
+      REF: Referencias Bibliográficas
+----------------------------------------
+[068] ORIGEN: puntocero49.json
+      REF: ROCKCONTENT. (04 de Noviembre de 2017). ROCKCONTENT. Obtenido de ¿Qué es endomarketing? Entiende su importancia: https://rockcontent.com/es/blog/ endomarketing/
+----------------------------------------
+[069] ORIGEN: busq57.json
+      REF: Rocha José (2018). Lagunas de Oxidación de la Antigua y Colapsada PTAR de Albarrancho[Fotografía]. Noticias Ambientales Cochabamba. https:// noticiasambientalescochabamba.wordpress.com/tag/zona/
+----------------------------------------
+[070] ORIGEN: puntocero51.json
+      REF: Chenche-García, F. M., Llaguno-Bajaña, B. G., Contreras-Cruz, J. H., y Rivera-Silva, L. L. (2023). Relaciones interpersonales en la convivencia personal. RECIMUNDO, 7(1), 372-380. https://doi.org/10.26820/recimundo/7.(1).enero.2023.372-380
+----------------------------------------
+[071] ORIGEN: busq56.json
+      REF: Pastrana, P. C. (2021). Aproximaciones de perspectivas de género para el desarrollo de la economía y la industria cultural y creativa. Revista Anales, 60, 7–18. https://doi.org/10.18537/auc.60.02
+----------------------------------------
+[072] ORIGEN: puntocero46.json
+      REF: Mackert, J. y Müller, H. P. (Eds.) (2000). Citizenship – Soziologie der Staatsbürgerschaft. Westdeutscher Verlag.
+----------------------------------------
+[073] ORIGEN: upal_18.json
+      REF: Pellicer, L., Méndez, I., & López, A. M. (2020). Autoconcepto e inteligencia emocional en función de la danza para la expresión lingüístico-comunicativa y artística. European Journal of Child Development, Education and Psychopathology, 8(2), 153-160. https://doi.org/10.30552/ejpad.v8i2.140
+----------------------------------------
+[074] ORIGEN: busq55.json
+      REF: Monterrosa—Castro,Á.,DávilaRuiz,R.,Mejía Mantilla,A.,ContrerasSaldarriaga, J., Mercado Lara , M., & Flores Monterrosa,C. (2020). Estrés laboral, ansiedad y miedo al COVID-19 en médicos generales colombianos. MedUNAB, 23(2),195—213.doi:10.29375/01237047.3890
+----------------------------------------
+[075] ORIGEN: busq57.json
+      REF: Autoridad de Fiscalización y Control Social de Agua Potable y Saneamiento Básico (AAPS). (2024). Indicadores de desempeño: Gestión 2023 de las EPSA reguladas en Bolivia.
+----------------------------------------
+[076] ORIGEN: upal_17.json
+      REF: Stadler, M. (2011). Todo lo que siempre has querido saber sobre la Banda de Möbius y nunca te has atrevido a preguntar. Recuperado el 22 de 02 de 2025: http:// www.ehu.es/~mtwmastm/Mobius\Granad\23abril09.pdf
+----------------------------------------
+[077] ORIGEN: upal_13.json
+      REF: BIBLIOGRAFÍA
+----------------------------------------
+[078] ORIGEN: puntocero46.json
+      REF: ISSN 224-8838 Punto Cero año 28 n° 46 Junio de 2023 20 21 Benhabib, S. (1999). Kulturelle Vielfalt und demokratische Gleichheit. Politische Partizipation im Zeitalter der Globalisierung. Fischer Taschenbuch Verlag.
+----------------------------------------
+[079] ORIGEN: upal_16.json
+      REF: OMS. (2021). Las nuevas Directrices mundiales de la OMS sobre la calidad del aire tienen como objetivo evitar millones de muertes debidas a la contaminación del aire. Obtenido de https://www.who.int/es/news/item/22-09-2021-new-who-global-air-quality-guidelines-aim-to-save-millions-of-lives-from-air-pollution
+----------------------------------------
+[080] ORIGEN: upal_14.json
+      REF: ACNUR. (2008). https://www.corteidh.or.cr/. Obtenido de https:/ www corteidh.or.cr/sitios/observaciones/complementarias/ACNUR DirectricesACNURparaladeterminaciondelinteressuperiordelni%C3%B1o.pdf
+----------------------------------------
+[081] ORIGEN: puntocero46.json
+      REF: Kymlicka, W. (1996). Ciudadanía multicultural. Una teoría liberal de los derechos de las minorías. Paidós.
+----------------------------------------
+[082] ORIGEN: upal_17.json
+      REF: Junco Chávez, L. (2024). Incidencias de la falta de conectividad en el proceso de enseñanza-aprendizaje de los estudiantes del quinto año de la Escuela de Educación Básica Víctor Hugo [Tesis de posgrado, Universidad Técnica de Babahoyo]. Universidad Técnica de Babahoyo, Vicerrectorado de Investigación y Postgrado, Centro de Estudios de Postgrado.
+----------------------------------------
+[083] ORIGEN: busq56.json
+      REF: UNCTAD. (2008). Creative Economy Report 2008. https://unctad.org/system/ files/official-document/ditc20082cer\en.pdf
+----------------------------------------
+[084] ORIGEN: busq55.json
+      REF: Weller, J. (2020). La pandemia del COVID-19 y su efecto en las tendencias de los mercados laborales. Documentos de Proyectos (LC/TS.2020/67). Santiago: Comisión Económica para América Latina (CEPAL). Recuperado de https://repositorio.cepal.org/bitstream/handle/11362/45759/1/S2000387\es.pdf
+----------------------------------------
+[085] ORIGEN: puntocero46.json
+      REF: UNESCO (2001). Declaración Universal de la UNESCO sobre la diversidad cultural. UNESCO, http://portal.unesco.org/
+----------------------------------------
+[086] ORIGEN: upal_14.json
+      REF: Bofi ll, A., & Cots, J. (1999). Save the children. Recuperado el 09 de 09 de 2022, de https://www.savethechildren.es/sites/default/fi les/imce/docs/declaracion\de\ginebra\de\derechos\del\nino.pdf
+----------------------------------------
+[087] ORIGEN: busq57.json
+      REF: Servicio Municipal de Agua Potable y Alcantarillado (SEMAPA). (2021). Plan estratégico institucional 2021-2025.
+----------------------------------------
+[088] ORIGEN: puntocero48.json
+      REF: Siciliano, S. (2019). Diseño curricular para la Educación Primaria. Primer Ciclo, Segundo Ciclo [Archivo PDF].http://servicios.abc.gov.ar/lainstitucion/organismos/consejogeneral/ disenioscurriculares/primaria/2018/dis-curricular-PBA-completo.pdf
+----------------------------------------
+[089] ORIGEN: puntocero50.json
+      REF: GCG GLOBAL. (2022). Planos según el ángul o de la cámara. En: https://edu.gcfglobal.org/es/ curso-de-fotografia-digital/planos-fotograficos-angulo-de-la-camara/1/#
+----------------------------------------
+[090] ORIGEN: busq57.json
+      REF: Gobierno Autónomo Departamental de Cochabamba (GADC). (2014). Plan director de la Cuenca del Río Rocha: Estado de situación y propuesta de lineamientos estratégicos.
+----------------------------------------
+[091] ORIGEN: upal_18.json
+      REF: Gross, J. J. (1999). Emotion regulation: Past, present, future. Cognition and Emotion, 13(5), 551–573. https://doi. org/10.1080/026999399379186
+----------------------------------------
+[092] ORIGEN: puntocero50.json
+      REF: José Felipez. 2023. Comunicación personal. 24 de marzo.
+----------------------------------------
+[093] ORIGEN: puntocero48.json
+      REF: Ciapuscio, G. (1994). Tipos textuales. Eudeba.
+----------------------------------------
+[094] ORIGEN: puntocero51.json
+      REF: Gonzales-García, J. (2018). El enfoque multimodal del proceso de alfabetización. Edur, 34, 2-28. DOI: http://dx.doi.org/10.1590/0102-4698177266
+----------------------------------------
+[095] ORIGEN: upal_13.json
+      REF: Ministerio de Salud y Deportes del Estado Plurinacional de Bolivia. (2021l). COVID-19: hasta hoy la inmunización alcanza a 8.650.062 vacunas con primeras, segundas, unidosis y terceras dosis. Disponible en: https://www.minsalud.gob.bo/6276-covid-19-hasta-hoyla-inmunizacion-alcanza-a-8-650-062-vacunas-con-primeras-segundas-unidosis-y-tercerasdosis (Fecha de consulta 04 de agosto de 2021)
+----------------------------------------
+[096] ORIGEN: busq56.json
+      REF: UNESCO. (2010). Políticas para la creatividad. UNESCO 2010.
+----------------------------------------
+[097] ORIGEN: busq55.json
+      REF: Castillo M. & García L. (2001).Marx, entre el trabajo y el empleo. Documentos de trabajo de la Facultad de Ciencias Económicas y Empresariales 01—23,
+----------------------------------------
+[098] ORIGEN: busq57.json
+      REF: Roque, D., Escobar, J., De la Oliva, F., Moreno, T., Chaparro, E., y Cifuentes, A. (s. f.). Los costos ambientales en los proyectos de inversión. Palermo Business Review, (22), 85-100.
+----------------------------------------
+[099] ORIGEN: busq57.json
+      REF: Asamblea Legislativa Plurinacional de Bolivia. (2013). Ley N° 393 de Servicios Financieros. Gaceta Oficial de Bolivia. https://servdmzw.asfi.gob.bo/circular/ Leyes/Ley393ServiciosFinancieros.pdf
+----------------------------------------
+[100] ORIGEN: upal_17.json
+      REF: Romero, Laura, Del Castillo, Carmen, Limpias, Jesús, & Salazar, Xavier. (2019). Análisis de la implementación del modelo educativo socio comunitario productivo en el municipio de Colquencha - La Paz. Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales, 6(2), 91-99. Recuperado el 15 de 02 de 2025 de: http:// www.scielo.org.bo/scielo.php?script=sci\arttext&pid=S2409-16182019000200012
+----------------------------------------

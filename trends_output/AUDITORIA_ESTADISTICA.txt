@@ -1,0 +1,43 @@
+================================================================================
+INFORME DE EVOLUCIÓN LÉXICA TRICRONOLÓGICO (2017-2026)
+================================================================================
+
+PARTE 1: TENDENCIAS EMERGENTES (Pico 2024-2026)
+Palabra              | Pendiente    | Revistas  
+--------------------------------------------------
+sueño                | 0.001496     | 1         
+electoral            | 0.000938     | 2         
+aduanero             | 0.000771     | 2         
+del                  | 0.000630     | 3         
+andina               | 0.000579     | 2         
+hospital             | 0.000549     | 2         
+afectivo             | 0.000532     | 2         
+partido              | 0.000512     | 2         
+mercancía            | 0.000507     | 2         
+clase                | 0.000479     | 3         
+tutoría              | 0.000466     | 1         
+periodístico         | 0.000416     | 1         
+líder                | 0.000414     | 1         
+película             | 0.000406     | 2         
+droga                | 0.000403     | 1         
+potable              | 0.000398     | 2         
+wright               | 0.000392     | 2         
+comentario           | 0.000391     | 2         
+chico                | 0.000368     | 2         
+división             | 0.000359     | 3         
+
+PARTE 2: COMPARATIVA DE DENSIDAD POR ERAS (Aplanamiento Estructural)
+Palabra              | PRE-IA %     | TRANS. %     | CONS. %      | ESTAB.%
+---------------------------------------------------------------------------
+that                 | nan          | nan          | nan          | 76.82%
+with                 | nan          | nan          | nan          | 69.39%
+control              | nan          | nan          | nan          | 68.52%
+individuo            | nan          | nan          | nan          | 68.28%
+muestra              | nan          | nan          | nan          | 66.68%
+new                  | nan          | nan          | nan          | 57.11%
+experimentar         | nan          | nan          | nan          | 56.37%
+representar          | nan          | nan          | nan          | 55.02%
+situación            | nan          | nan          | nan          | 54.68%
+centro               | nan          | nan          | nan          | 52.12%
+línea                | nan          | nan          | nan          | 51.36%
+mundo                | nan          | nan          | nan          | 50.40%

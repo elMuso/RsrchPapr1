@@ -1,0 +1,1593 @@
+==========================================================================================
+REPORTE MAESTRO INTEGRADO (DATOS + GRÁFICOS)
+==========================================================================================
+
+
+============================================================
+EVOLUCIÓN ANUAL DE TÉRMINOS: Busqueda
+============================================================
+Palabra       a      de       el     en     que     uno       y      él
+Año                                                                    
+2017     1.6720  7.8740  10.2450  3.460  2.2560  1.6640  2.8740  1.6270
+2018     1.6660  8.0965  10.4170  3.129  2.0595  1.5360  2.9655  1.5985
+2021     1.6330  7.6700  10.8240  3.404  1.9390  1.4890  2.6890  1.7060
+2024     1.7155  7.4930  10.0445  2.997  2.1340  1.7220  2.6655  1.7980
+2025     1.6310  7.5385   9.6945  3.090  2.0735  1.5235  2.7765  1.7105
+2026     1.5570  7.4520   9.0420  2.977  1.4350  1.6760  2.8460  1.3420
+
+
+============================================================
+EVOLUCIÓN ANUAL DE TÉRMINOS: Punto Cero
+============================================================
+Palabra       a      de       el      en     que    the       y      él
+Año                                                                    
+2017     1.5900  6.9945  10.1605  3.0030  2.7015    NaN  2.8065  2.2205
+2018     1.4770  7.2240  11.1990  3.1140  2.4660    NaN  2.8170  2.2820
+2019     1.8675  6.3035   9.4405  2.6710  2.1150  1.994  2.6060  1.8040
+2020     1.8260  6.6210   9.9210  2.8415  2.1805    NaN  3.3900  1.9130
+2021     1.8350  7.0965  10.1340  2.9405  2.2760    NaN  3.3390  1.8670
+2022     1.8470  6.9565   9.6575  2.9985  2.2295    NaN  2.5590  2.1430
+2023     1.7345  6.6435   9.5430  3.0080  2.1515    NaN  2.7145  2.0615
+2024     1.5340  6.5395  10.2045  2.8790  2.4245    NaN  3.1045  1.9910
+2025     1.4990  6.5145   9.4835  2.7895  2.0650    NaN  2.8315  1.7560
+
+
+============================================================
+EVOLUCIÓN ANUAL DE TÉRMINOS: Orbis Tertius
+============================================================
+Palabra       a      de       el      en     que     uno       y      él
+Año                                                                     
+2017     1.7310  7.4900   8.9265  3.0560  2.0005  1.6535  2.6385  1.8875
+2018     2.0475  6.1560   9.3900  2.8390  3.0710  1.9105  2.5285  2.4195
+2019     1.6815  6.9600   9.8025  2.9465  2.5605  1.6155  2.9830  2.1555
+2020     1.6295  7.1095   8.9620  2.8815  2.0205  1.8280  2.5095  1.9000
+2021     1.8630  6.6965   9.9155  2.7735  2.5245  1.7990  2.8050  1.8905
+2022     1.9475  6.4600   9.6430  2.7915  2.4790  1.5710  2.7195  1.9525
+2023     1.7010  7.1620  10.0420  3.0110  2.1310  1.7705  2.8990  1.6975
+2024     1.6665  6.9635   9.2640  2.7440  2.0390  1.6430  2.7435  1.7385
+2025     1.6210  6.8245   9.4210  2.8500  1.5600  1.4130  2.7325  1.3830
+
+MÉTRICA: TTR | Media Pre: 0.1392 | Media Post: 0.1301 | Delta: -0.0091
+DETALLE CRONOLÓGICO DE TTR (TABLA DE PUNTOS DEL GRÁFICO):
+     Fecha       Revista    TTR
+2017-01-01      Busqueda 0.1145
+2017-01-01    Punto Cero 0.1795
+2017-01-01 Orbis Tertius 0.1067
+2017-06-01    Punto Cero 0.1176
+2017-06-01 Orbis Tertius 0.1693
+2018-01-01      Busqueda 0.1226
+2018-01-01    Punto Cero 0.1546
+2018-01-01 Orbis Tertius 0.1348
+2018-06-01      Busqueda 0.1158
+2018-06-01 Orbis Tertius 0.0863
+2019-01-01 Orbis Tertius 0.1478
+2019-01-01    Punto Cero 0.1635
+2019-06-01    Punto Cero 0.1479
+2019-06-01 Orbis Tertius 0.0935
+2020-01-01    Punto Cero 0.1511
+2020-01-01 Orbis Tertius 0.1496
+2020-06-01    Punto Cero 0.1745
+2020-06-01 Orbis Tertius 0.1533
+2021-01-01      Busqueda 0.1461
+2021-01-01    Punto Cero 0.1376
+2021-01-01 Orbis Tertius 0.1850
+2021-06-01 Orbis Tertius 0.1317
+2021-06-01    Punto Cero 0.1251
+2022-01-01    Punto Cero 0.1302
+2022-01-01 Orbis Tertius 0.1521
+2022-06-01    Punto Cero 0.1265
+2022-06-01 Orbis Tertius 0.1415
+2023-01-01    Punto Cero 0.1546
+2023-01-01 Orbis Tertius 0.1425
+2023-06-01    Punto Cero 0.1318
+2023-06-01 Orbis Tertius 0.1150
+2024-01-01    Punto Cero 0.1366
+2024-01-01 Orbis Tertius 0.1368
+2024-01-01      Busqueda 0.1218
+2024-06-01      Busqueda 0.1350
+2024-06-01    Punto Cero 0.1389
+2024-06-01 Orbis Tertius 0.1150
+2025-01-01      Busqueda 0.1188
+2025-01-01    Punto Cero 0.1151
+2025-01-01 Orbis Tertius 0.1248
+2025-06-01 Orbis Tertius 0.1390
+2025-06-01      Busqueda 0.1122
+2025-06-01    Punto Cero 0.1474
+2026-01-01      Busqueda 0.1260
+
+MÉTRICA: Std_Sent | Media Pre: 26.1567 | Media Post: 24.0635 | Delta: -2.0931
+DETALLE CRONOLÓGICO DE Std_Sent (TABLA DE PUNTOS DEL GRÁFICO):
+     Fecha       Revista  Std_Sent
+2017-01-01      Busqueda     25.88
+2017-01-01    Punto Cero     25.01
+2017-01-01 Orbis Tertius     25.74
+2017-06-01    Punto Cero     24.04
+2017-06-01 Orbis Tertius     29.87
+2018-01-01      Busqueda     26.21
+2018-01-01    Punto Cero     23.00
+2018-01-01 Orbis Tertius     26.00
+2018-06-01      Busqueda     34.57
+2018-06-01 Orbis Tertius     29.90
+2019-01-01 Orbis Tertius     27.71
+2019-01-01    Punto Cero     22.19
+2019-06-01    Punto Cero     25.97
+2019-06-01 Orbis Tertius     31.51
+2020-01-01    Punto Cero     22.76
+2020-01-01 Orbis Tertius     27.75
+2020-06-01    Punto Cero     25.33
+2020-06-01 Orbis Tertius     21.31
+2021-01-01      Busqueda     22.01
+2021-01-01    Punto Cero     23.67
+2021-01-01 Orbis Tertius     34.17
+2021-06-01 Orbis Tertius     36.84
+2021-06-01    Punto Cero     22.22
+2022-01-01    Punto Cero     19.81
+2022-01-01 Orbis Tertius     27.94
+2022-06-01    Punto Cero     19.81
+2022-06-01 Orbis Tertius     25.01
+2023-01-01    Punto Cero     20.44
+2023-01-01 Orbis Tertius     30.79
+2023-06-01    Punto Cero     18.08
+2023-06-01 Orbis Tertius     28.77
+2024-01-01    Punto Cero     19.92
+2024-01-01 Orbis Tertius     27.51
+2024-01-01      Busqueda     25.35
+2024-06-01      Busqueda     32.07
+2024-06-01    Punto Cero     20.13
+2024-06-01 Orbis Tertius     29.17
+2025-01-01      Busqueda     24.17
+2025-01-01    Punto Cero     18.26
+2025-01-01 Orbis Tertius     23.47
+2025-06-01 Orbis Tertius     20.62
+2025-06-01      Busqueda     30.59
+2025-06-01    Punto Cero     17.41
+2026-01-01      Busqueda     22.33
+
+MÉTRICA: Words | Media Pre: 41132.9259 | Media Post: 49277.7647 | Delta: 8144.8388
+DETALLE CRONOLÓGICO DE Words (TABLA DE PUNTOS DEL GRÁFICO):
+     Fecha       Revista  Words
+2017-01-01      Busqueda  48503
+2017-01-01    Punto Cero  22313
+2017-01-01 Orbis Tertius  60679
+2017-06-01    Punto Cero  45011
+2017-06-01 Orbis Tertius  30658
+2018-01-01      Busqueda  45496
+2018-01-01    Punto Cero  28226
+2018-01-01 Orbis Tertius  53066
+2018-06-01      Busqueda  52098
+2018-06-01 Orbis Tertius  76683
+2019-01-01 Orbis Tertius  42860
+2019-01-01    Punto Cero  33851
+2019-06-01    Punto Cero  30485
+2019-06-01 Orbis Tertius  72663
+2020-01-01    Punto Cero  37602
+2020-01-01 Orbis Tertius  39109
+2020-06-01    Punto Cero  23601
+2020-06-01 Orbis Tertius  26445
+2021-01-01      Busqueda  48003
+2021-01-01    Punto Cero  35073
+2021-01-01 Orbis Tertius  24091
+2021-06-01 Orbis Tertius  27427
+2021-06-01    Punto Cero  49410
+2022-01-01    Punto Cero  42711
+2022-01-01 Orbis Tertius  31824
+2022-06-01    Punto Cero  49112
+2022-06-01 Orbis Tertius  33589
+2023-01-01    Punto Cero  34424
+2023-01-01 Orbis Tertius  42493
+2023-06-01    Punto Cero  46880
+2023-06-01 Orbis Tertius  52767
+2024-01-01    Punto Cero  49984
+2024-01-01 Orbis Tertius  54102
+2024-01-01      Busqueda  56441
+2024-06-01      Busqueda  47372
+2024-06-01    Punto Cero  36846
+2024-06-01 Orbis Tertius  54644
+2025-01-01      Busqueda  51249
+2025-01-01    Punto Cero  57284
+2025-01-01 Orbis Tertius  55867
+2025-06-01 Orbis Tertius  48762
+2025-06-01      Busqueda  51276
+2025-06-01    Punto Cero  40941
+2026-01-01      Busqueda  56390
+
+MÉTRICA: Density | Media Pre: 25.0221 | Media Post: 23.6971 | Delta: -1.3250
+DETALLE CRONOLÓGICO DE Density (TABLA DE PUNTOS DEL GRÁFICO):
+     Fecha       Revista   Density
+2017-01-01      Busqueda 27.527242
+2017-01-01    Punto Cero 25.384528
+2017-01-01 Orbis Tertius 25.042922
+2017-06-01    Punto Cero 25.720571
+2017-06-01 Orbis Tertius 24.409236
+2018-01-01      Busqueda 27.707674
+2018-01-01    Punto Cero 26.232342
+2018-01-01 Orbis Tertius 25.233476
+2018-06-01      Busqueda 33.225765
+2018-06-01 Orbis Tertius 30.285545
+2019-01-01 Orbis Tertius 27.178186
+2019-01-01    Punto Cero 21.547422
+2019-06-01    Punto Cero 26.348315
+2019-06-01 Orbis Tertius 28.461810
+2020-01-01    Punto Cero 23.935073
+2020-01-01 Orbis Tertius 23.745598
+2020-06-01    Punto Cero 20.812169
+2020-06-01 Orbis Tertius 20.971451
+2021-01-01      Busqueda 22.515478
+2021-01-01    Punto Cero 24.154959
+2021-01-01 Orbis Tertius 24.018943
+2021-06-01 Orbis Tertius 31.525287
+2021-06-01    Punto Cero 21.661552
+2022-01-01    Punto Cero 20.743565
+2022-01-01 Orbis Tertius 21.887208
+2022-06-01    Punto Cero 21.362331
+2022-06-01 Orbis Tertius 23.957917
+2023-01-01    Punto Cero 20.297170
+2023-01-01 Orbis Tertius 25.490702
+2023-06-01    Punto Cero 19.738947
+2023-06-01 Orbis Tertius 27.525822
+2024-01-01    Punto Cero 22.058252
+2024-01-01 Orbis Tertius 22.523730
+2024-01-01      Busqueda 26.535496
+2024-06-01      Busqueda 33.034868
+2024-06-01    Punto Cero 21.725236
+2024-06-01 Orbis Tertius 25.618378
+2025-01-01      Busqueda 21.920017
+2025-01-01    Punto Cero 21.091311
+2025-01-01 Orbis Tertius 21.695922
+2025-06-01 Orbis Tertius 21.481057
+2025-06-01      Busqueda 29.117547
+2025-06-01    Punto Cero 20.267822
+2026-01-01      Busqueda 22.728738
+
+MÉTRICA: Avg_Sent | Media Pre: 29.6441 | Media Post: 28.4088 | Delta: -1.2353
+DETALLE CRONOLÓGICO DE Avg_Sent (TABLA DE PUNTOS DEL GRÁFICO):
+     Fecha       Revista  Avg_Sent
+2017-01-01      Busqueda     32.54
+2017-01-01    Punto Cero     30.33
+2017-01-01 Orbis Tertius     29.57
+2017-06-01    Punto Cero     30.07
+2017-06-01 Orbis Tertius     28.98
+2018-01-01      Busqueda     32.59
+2018-01-01    Punto Cero     30.39
+2018-01-01 Orbis Tertius     29.57
+2018-06-01      Busqueda     38.98
+2018-06-01 Orbis Tertius     35.16
+2019-01-01 Orbis Tertius     31.72
+2019-01-01    Punto Cero     25.76
+2019-06-01    Punto Cero     31.76
+2019-06-01 Orbis Tertius     33.13
+2020-01-01    Punto Cero     28.92
+2020-01-01 Orbis Tertius     27.92
+2020-06-01    Punto Cero     25.09
+2020-06-01 Orbis Tertius     25.39
+2021-01-01      Busqueda     26.84
+2021-01-01    Punto Cero     28.84
+2021-01-01 Orbis Tertius     28.92
+2021-06-01 Orbis Tertius     36.65
+2021-06-01    Punto Cero     26.08
+2022-01-01    Punto Cero     24.94
+2022-01-01 Orbis Tertius     26.28
+2022-06-01    Punto Cero     25.61
+2022-06-01 Orbis Tertius     28.36
+2023-01-01    Punto Cero     24.78
+2023-01-01 Orbis Tertius     30.24
+2023-06-01    Punto Cero     24.15
+2023-06-01 Orbis Tertius     32.23
+2024-01-01    Punto Cero     26.82
+2024-01-01 Orbis Tertius     27.64
+2024-01-01      Busqueda     31.26
+2024-06-01      Busqueda     38.63
+2024-06-01    Punto Cero     25.96
+2024-06-01 Orbis Tertius     30.51
+2025-01-01      Busqueda     26.34
+2025-01-01    Punto Cero     25.61
+2025-01-01 Orbis Tertius     26.24
+2025-06-01 Orbis Tertius     25.75
+2025-06-01      Busqueda     34.80
+2025-06-01    Punto Cero     24.42
+2026-01-01      Busqueda     27.57
+
+2. AUDITORÍA DETALLADA POR SECCIONES DE LOS DOCUMENTOS
+============================================================
+
+>>> SECCIÓN: CONTENIDO
+------------------
+COMPARATIVA POR REVISTA Y ERA (DENSIDAD Y RIQUEZA):
+                       S_Density                S_TTR                S_Std          
+                            mean        std      mean       std       mean       std
+Revista       Era                                                                   
+Busqueda      Post-IA  49.511367  14.882817  0.150100  0.012791  29.446000  5.080997
+              Pre-IA   43.616797  18.934065  0.177075  0.047662  28.730000  4.059943
+Orbis Tertius Post-IA  46.902563  13.116869  0.163600  0.030329  27.721667  4.942645
+              Pre-IA   49.177739  15.756923  0.168033  0.046419  30.370000  6.762947
+Punto Cero    Post-IA  30.321198  10.921574  0.203317  0.026890  21.085000  1.538451
+              Pre-IA   54.265923  13.334822  0.179382  0.025227  25.048182  2.388019
+
+VARIACIÓN DE PESO ESTRUCTURAL (Post-IA vs Pre-IA):
+Revista: Busqueda
+  * Cambio en Peso Relativo: +5.89% del total del artículo.
+  * Variación de Riqueza (TTR): -15.23%.
+Revista: Orbis Tertius
+  * Cambio en Peso Relativo: -2.28% del total del artículo.
+  * Variación de Riqueza (TTR): -2.64%.
+Revista: Punto Cero
+  * Cambio en Peso Relativo: -23.94% del total del artículo.
+  * Variación de Riqueza (TTR): +13.34%.
+
+TABLA RESUMEN GLOBAL: SECCIÓN CONTENIDO
+----------------------------------------
+Métrica                   |     Pre-IA |    Post-IA |       Diff | Cambio %
+---------------------------------------------------------------------------
+TTR (Riqueza)             |     0.1740 |     0.1736 |    -0.0003 |   -0.20%
+Std (Sintaxis)            |    27.9589 |    25.8865 |    -2.0724 |   -7.41%
+Peso Estructural          |    50.4269% |    41.8176% |    -8.6092 |  -17.07%
+
+================================================================================
+DESGLOSE INDIVIDUAL DE DOCUMENTOS (Sección Contenido):
+         Archivo     Era           Rev  Palabras    TTR  Var_Sintax  %_del_Total
+puntocero46.json Post-IA    Punto Cero     14486 0.1872       22.89    42.081106
+    upal_13.json Post-IA Orbis Tertius     25387 0.1554       34.39    59.743958
+puntocero47.json Post-IA    Punto Cero      8620 0.2441       22.72    18.387372
+    upal_14.json Post-IA Orbis Tertius     33843 0.1304       26.72    64.136676
+     busq54.json Post-IA      Busqueda     33641 0.1401       25.69    59.603834
+puntocero48.json Post-IA    Punto Cero     20876 0.1680       21.26    41.765365
+    upal_15.json Post-IA Orbis Tertius     20239 0.1747       28.71    37.408968
+     busq55.json Post-IA      Busqueda     30625 0.1432       34.61    64.647893
+puntocero49.json Post-IA    Punto Cero     12381 0.1904       20.64    33.602019
+    upal_16.json Post-IA Orbis Tertius     27608 0.1406       31.86    50.523388
+     busq56.json Post-IA      Busqueda     19257 0.1631       28.16    37.575367
+puntocero50.json Post-IA    Punto Cero      9859 0.2156       18.93    17.210739
+    upal_17.json Post-IA Orbis Tertius     20031 0.1642       22.73    35.854798
+     busq57.json Post-IA      Busqueda     15451 0.1649       34.90    30.133006
+puntocero51.json Post-IA    Punto Cero     11824 0.2146       20.07    28.880584
+    upal_18.json Post-IA Orbis Tertius     16456 0.2163       21.92    33.747590
+     busq58.json Post-IA      Busqueda     31351 0.1392       23.87    55.596737
+     busq49.json  Pre-IA      Busqueda     21892 0.1495       24.75    45.135352
+puntocero34.json  Pre-IA    Punto Cero     16152 0.1950       26.06    72.388294
+     upal_1.json  Pre-IA Orbis Tertius     22677 0.1416       27.19    37.372073
+puntocero35.json  Pre-IA    Punto Cero     25654 0.1370       22.47    56.994957
+     upal_2.json  Pre-IA Orbis Tertius      4616 0.2565       28.84    15.056429
+     busq51.json  Pre-IA      Busqueda      9554 0.2359       32.65    20.999648
+puntocero36.json  Pre-IA    Punto Cero     15230 0.1867       22.48    53.957344
+     upal_3.json  Pre-IA Orbis Tertius     31413 0.1531       25.54    59.196095
+     busq52.json  Pre-IA      Busqueda     35003 0.1290       31.78    67.186840
+     upal_4.json  Pre-IA Orbis Tertius     51179 0.0921       30.47    66.740999
+puntocero38.json  Pre-IA    Punto Cero     20326 0.2116       27.57    60.045493
+     upal_5.json  Pre-IA Orbis Tertius     20663 0.1877       26.41    48.210453
+puntocero39.json  Pre-IA    Punto Cero     19328 0.1712       24.36    63.401673
+     upal_6.json  Pre-IA Orbis Tertius     43992 0.1070       34.26    60.542504
+puntocero40.json  Pre-IA    Punto Cero     17166 0.1998       24.98    45.651827
+     upal_7.json  Pre-IA Orbis Tertius     21159 0.1522       32.72    54.102636
+puntocero41.json  Pre-IA    Punto Cero     14227 0.2017       30.21    60.281344
+     upal_8.json  Pre-IA Orbis Tertius      9307 0.2136       23.68    35.193798
+     busq53.json  Pre-IA      Busqueda     19751 0.1939       25.74    41.145345
+puntocero42.json  Pre-IA    Punto Cero     24233 0.1452       24.47    69.093035
+     upal_9.json  Pre-IA Orbis Tertius     13700 0.2030       44.94    56.867710
+puntocero43.json  Pre-IA    Punto Cero     22894 0.1573       25.99    46.334750
+    upal_10.json  Pre-IA Orbis Tertius     19365 0.1402       38.98    70.605608
+puntocero44.json  Pre-IA    Punto Cero     18286 0.1672       22.23    42.813327
+    upal_11.json  Pre-IA Orbis Tertius     15699 0.1748       31.01    49.330694
+puntocero45.json  Pre-IA    Punto Cero     12751 0.2005       24.71    25.963105
+    upal_12.json  Pre-IA Orbis Tertius     12399 0.1946       20.40    36.913871
+..........................................................................................
+
+>>> SECCIÓN: TITULO
+------------
+COMPARATIVA POR REVISTA Y ERA (DENSIDAD Y RIQUEZA):
+                      S_Density               S_TTR                S_Std           
+                           mean       std      mean       std       mean        std
+Revista       Era                                                                  
+Busqueda      Post-IA  0.478752  0.174810  0.524800  0.062673  36.670000  50.781586
+              Pre-IA   0.272898  0.052143  0.585200  0.041983  23.332500  16.641569
+Orbis Tertius Post-IA  0.414430  0.296855  0.591283  0.085105  21.713333  12.109249
+              Pre-IA   0.802697  0.551405  0.558033  0.120314  23.138333  14.422286
+Punto Cero    Post-IA  0.256854  0.051362  0.660000  0.046917  33.643333  31.573347
+              Pre-IA   0.276399  0.112314  0.633836  0.077844  13.579091  11.227508
+
+VARIACIÓN DE PESO ESTRUCTURAL (Post-IA vs Pre-IA):
+Revista: Busqueda
+  * Cambio en Peso Relativo: +0.21% del total del artículo.
+  * Variación de Riqueza (TTR): -10.32%.
+Revista: Orbis Tertius
+  * Cambio en Peso Relativo: -0.39% del total del artículo.
+  * Variación de Riqueza (TTR): +5.96%.
+Revista: Punto Cero
+  * Cambio en Peso Relativo: -0.02% del total del artículo.
+  * Variación de Riqueza (TTR): +4.13%.
+
+TABLA RESUMEN GLOBAL: SECCIÓN TITULO
+----------------------------------------
+Métrica                   |     Pre-IA |    Post-IA |       Diff | Cambio %
+---------------------------------------------------------------------------
+TTR (Riqueza)             |     0.5929 |     0.5960 |    +0.0030 |   +0.51%
+Std (Sintaxis)            |    19.2726 |    30.3229 |   +11.0503 |  +57.34%
+Peso Estructural          |     0.5098% |     0.3777% |    -0.1321 |  -25.90%
+
+================================================================================
+DESGLOSE INDIVIDUAL DE DOCUMENTOS (Sección Titulo):
+         Archivo     Era           Rev  Palabras    TTR  Var_Sintax  %_del_Total
+puntocero46.json Post-IA    Punto Cero        79 0.7468       39.00     0.229491
+    upal_13.json Post-IA Orbis Tertius        97 0.7010       31.33     0.228273
+puntocero47.json Post-IA    Punto Cero       167 0.6407       81.00     0.356229
+    upal_14.json Post-IA Orbis Tertius       117 0.5812        0.00     0.221729
+     busq54.json Post-IA      Busqueda       162 0.6111       19.00     0.287025
+puntocero48.json Post-IA    Punto Cero       119 0.6723       15.11     0.238076
+    upal_15.json Post-IA Orbis Tertius       500 0.4580       19.99     0.924180
+     busq55.json Post-IA      Busqueda       156 0.5641        0.00     0.329308
+puntocero49.json Post-IA    Punto Cero        93 0.6559        8.50     0.252402
+    upal_16.json Post-IA Orbis Tertius        97 0.6186       18.50     0.177513
+     busq56.json Post-IA      Busqueda       240 0.5125       42.35     0.468302
+puntocero50.json Post-IA    Punto Cero       146 0.6164       58.25     0.254870
+    upal_17.json Post-IA Orbis Tertius       347 0.5418       32.56     0.621118
+     busq57.json Post-IA      Busqueda       323 0.4768      122.00     0.629924
+puntocero51.json Post-IA    Punto Cero        86 0.6279        0.00     0.210058
+    upal_18.json Post-IA Orbis Tertius       153 0.6471       27.90     0.313769
+     busq58.json Post-IA      Busqueda       383 0.4595        0.00     0.679198
+     busq49.json  Pre-IA      Busqueda       156 0.5641       38.08     0.321630
+puntocero34.json  Pre-IA    Punto Cero        42 0.8333        0.00     0.188231
+     upal_1.json  Pre-IA Orbis Tertius      1066 0.3189       19.79     1.756786
+puntocero35.json  Pre-IA    Punto Cero        88 0.5682       14.00     0.195508
+     upal_2.json  Pre-IA Orbis Tertius       103 0.7087       18.39     0.335965
+     busq51.json  Pre-IA      Busqueda       143 0.5804       23.62     0.314313
+puntocero36.json  Pre-IA    Punto Cero        62 0.6613       22.00     0.219656
+     upal_3.json  Pre-IA Orbis Tertius       198 0.6364       20.33     0.373120
+     busq52.json  Pre-IA      Busqueda       118 0.5508       31.63     0.226496
+     upal_4.json  Pre-IA Orbis Tertius       282 0.5177       61.20     0.367748
+puntocero38.json  Pre-IA    Punto Cero       163 0.6074       17.88     0.481522
+     upal_5.json  Pre-IA Orbis Tertius       310 0.6194       41.76     0.723285
+puntocero39.json  Pre-IA    Punto Cero        93 0.6237        6.00     0.305068
+     upal_6.json  Pre-IA Orbis Tertius       640 0.4313       20.18     0.880778
+puntocero40.json  Pre-IA    Punto Cero       188 0.6383       17.39     0.499973
+     upal_7.json  Pre-IA Orbis Tertius       175 0.6114       12.84     0.447467
+puntocero41.json  Pre-IA    Punto Cero        61 0.5738        0.00     0.258464
+     upal_8.json  Pre-IA Orbis Tertius       450 0.5022       20.45     1.701645
+     busq53.json  Pre-IA      Busqueda       110 0.6455        0.00     0.229152
+puntocero42.json  Pre-IA    Punto Cero        67 0.5373        0.00     0.191030
+     upal_9.json  Pre-IA Orbis Tertius       366 0.4180        8.30     1.519240
+puntocero43.json  Pre-IA    Punto Cero        98 0.6633       31.36     0.198340
+    upal_10.json  Pre-IA Orbis Tertius       190 0.6105       17.58     0.692748
+puntocero44.json  Pre-IA    Punto Cero        99 0.6566       12.08     0.231790
+    upal_11.json  Pre-IA Orbis Tertius        72 0.6944       22.50     0.226244
+puntocero45.json  Pre-IA    Punto Cero       133 0.6090       28.66     0.270810
+    upal_12.json  Pre-IA Orbis Tertius       204 0.6275       14.34     0.607342
+..........................................................................................
+
+>>> SECCIÓN: RESUMEN
+--------------
+COMPARATIVA POR REVISTA Y ERA (DENSIDAD Y RIQUEZA):
+                      S_Density               S_TTR                S_Std          
+                           mean       std      mean       std       mean       std
+Revista       Era                                                                 
+Busqueda      Post-IA  2.487154  0.515230  0.383920  0.023147  20.918000  4.388926
+              Pre-IA   2.459031  0.338544  0.423475  0.024271  23.057500  4.780330
+Orbis Tertius Post-IA  3.316683  0.462521  0.363950  0.027707  25.335000  3.913621
+              Pre-IA   3.231301  0.674624  0.370233  0.045785  27.290000  7.524572
+Punto Cero    Post-IA  2.497528  0.422763  0.392867  0.026263  15.105000  3.462027
+              Pre-IA   2.063429  0.493132  0.425936  0.031956  19.676364  7.480844
+
+VARIACIÓN DE PESO ESTRUCTURAL (Post-IA vs Pre-IA):
+Revista: Busqueda
+  * Cambio en Peso Relativo: +0.03% del total del artículo.
+  * Variación de Riqueza (TTR): -9.34%.
+Revista: Orbis Tertius
+  * Cambio en Peso Relativo: +0.09% del total del artículo.
+  * Variación de Riqueza (TTR): -1.70%.
+Revista: Punto Cero
+  * Cambio en Peso Relativo: +0.43% del total del artículo.
+  * Variación de Riqueza (TTR): -7.76%.
+
+TABLA RESUMEN GLOBAL: SECCIÓN RESUMEN
+----------------------------------------
+Métrica                   |     Pre-IA |    Post-IA |       Diff | Cambio %
+---------------------------------------------------------------------------
+TTR (Riqueza)             |     0.4008 |     0.3800 |    -0.0208 |   -5.19%
+Std (Sintaxis)            |    23.5611 |    20.4253 |    -3.1358 |  -13.31%
+Peso Estructural          |     2.6411% |     2.7836% |    +0.1425 |   +5.40%
+
+================================================================================
+DESGLOSE INDIVIDUAL DE DOCUMENTOS (Sección Resumen):
+         Archivo     Era           Rev  Palabras    TTR  Var_Sintax  %_del_Total
+puntocero46.json Post-IA    Punto Cero       907 0.4223       14.36     2.634790
+    upal_13.json Post-IA Orbis Tertius      1309 0.4018       26.31     3.080507
+puntocero47.json Post-IA    Punto Cero       987 0.3951       12.20     2.105375
+    upal_14.json Post-IA Orbis Tertius      1461 0.3504       31.21     2.768776
+     busq54.json Post-IA      Busqueda      1159 0.3796       16.60     2.053472
+puntocero48.json Post-IA    Punto Cero      1166 0.4074       21.91     2.332746
+    upal_15.json Post-IA Orbis Tertius      2057 0.3316       27.76     3.802078
+     busq55.json Post-IA      Busqueda       985 0.4132       18.56     2.079287
+puntocero49.json Post-IA    Punto Cero       844 0.3886       14.30     2.290615
+    upal_16.json Post-IA Orbis Tertius      1661 0.3432       24.33     3.039675
+     busq56.json Post-IA      Busqueda      1331 0.3606       26.39     2.597124
+puntocero50.json Post-IA    Punto Cero      1337 0.3448       14.71     2.333985
+    upal_17.json Post-IA Orbis Tertius      1822 0.3655       21.32     3.261317
+     busq57.json Post-IA      Busqueda      1700 0.3641       24.85     3.315391
+puntocero51.json Post-IA    Punto Cero      1346 0.3990       13.15     3.287658
+    upal_18.json Post-IA Orbis Tertius      1925 0.3912       21.08     3.947746
+     busq58.json Post-IA      Busqueda      1348 0.4021       18.19     2.390495
+     busq49.json  Pre-IA      Busqueda      1140 0.4298       17.67     2.350370
+puntocero34.json  Pre-IA    Punto Cero       474 0.4684       13.16     2.124322
+     upal_1.json  Pre-IA Orbis Tertius      1701 0.3398       19.65     2.803276
+puntocero35.json  Pre-IA    Punto Cero       680 0.4103       28.58     1.510742
+     upal_2.json  Pre-IA Orbis Tertius      1483 0.3594       34.63     4.837237
+     busq51.json  Pre-IA      Busqueda      1332 0.3994       23.19     2.927730
+puntocero36.json  Pre-IA    Punto Cero       559 0.4580       33.66     1.980444
+     upal_3.json  Pre-IA Orbis Tertius      1932 0.3395       23.37     3.640749
+     busq52.json  Pre-IA      Busqueda      1107 0.4101       29.27     2.124842
+     upal_4.json  Pre-IA Orbis Tertius      2122 0.2809       26.59     2.767237
+puntocero38.json  Pre-IA    Punto Cero       610 0.4279       11.01     1.802015
+     upal_5.json  Pre-IA Orbis Tertius      1579 0.3616       26.53     3.684088
+puntocero39.json  Pre-IA    Punto Cero       471 0.4798       18.91     1.545022
+     upal_6.json  Pre-IA Orbis Tertius      1725 0.3206       28.77     2.373973
+puntocero40.json  Pre-IA    Punto Cero      1017 0.3923       14.98     2.704643
+     upal_7.json  Pre-IA Orbis Tertius       979 0.3984       21.28     2.503260
+puntocero41.json  Pre-IA    Punto Cero       757 0.4412       16.91     3.207491
+     upal_8.json  Pre-IA Orbis Tertius       798 0.3897       16.64     3.017584
+     busq53.json  Pre-IA      Busqueda      1168 0.4546       22.10     2.433181
+puntocero42.json  Pre-IA    Punto Cero       719 0.3853       28.16     2.050010
+     upal_9.json  Pre-IA Orbis Tertius       888 0.4516       36.35     3.686024
+puntocero43.json  Pre-IA    Punto Cero       943 0.4178       22.43     1.908521
+    upal_10.json  Pre-IA Orbis Tertius       826 0.3971       33.05     3.011631
+puntocero44.json  Pre-IA    Punto Cero       827 0.4051       14.40     1.936269
+    upal_11.json  Pre-IA Orbis Tertius      1094 0.4040       40.53     3.437657
+puntocero45.json  Pre-IA    Punto Cero       947 0.3992       14.24     1.928246
+    upal_12.json  Pre-IA Orbis Tertius      1012 0.4002       20.09     3.012891
+..........................................................................................
+
+>>> SECCIÓN: ABSTRACT
+----------------
+COMPARATIVA POR REVISTA Y ERA (DENSIDAD Y RIQUEZA):
+                      S_Density               S_TTR                S_Std          
+                           mean       std      mean       std       mean       std
+Revista       Era                                                                 
+Busqueda      Post-IA  2.068216  0.529564  0.472460  0.037444  18.146000  3.250389
+              Pre-IA   1.693255  0.374089  0.511375  0.070514  22.200000  6.147926
+Orbis Tertius Post-IA  2.934045  0.324397  0.433617  0.045361  24.760000  4.270335
+              Pre-IA   2.981387  0.637963  0.431492  0.050650  25.136667  6.368503
+Punto Cero    Post-IA  2.761602  0.792716  0.453367  0.019089  18.213333  2.086860
+              Pre-IA   2.099849  0.643300  0.466982  0.041021  21.795455  7.042226
+
+VARIACIÓN DE PESO ESTRUCTURAL (Post-IA vs Pre-IA):
+Revista: Busqueda
+  * Cambio en Peso Relativo: +0.37% del total del artículo.
+  * Variación de Riqueza (TTR): -7.61%.
+Revista: Orbis Tertius
+  * Cambio en Peso Relativo: -0.05% del total del artículo.
+  * Variación de Riqueza (TTR): +0.49%.
+Revista: Punto Cero
+  * Cambio en Peso Relativo: +0.66% del total del artículo.
+  * Variación de Riqueza (TTR): -2.92%.
+
+TABLA RESUMEN GLOBAL: SECCIÓN ABSTRACT
+----------------------------------------
+Métrica                   |     Pre-IA |    Post-IA |       Diff | Cambio %
+---------------------------------------------------------------------------
+TTR (Riqueza)             |     0.4578 |     0.4520 |    -0.0058 |   -1.26%
+Std (Sintaxis)            |    23.3404 |    20.5041 |    -2.8363 |  -12.15%
+Peso Estructural          |     2.4314% |     2.6185% |    +0.1871 |   +7.70%
+
+================================================================================
+DESGLOSE INDIVIDUAL DE DOCUMENTOS (Sección Abstract):
+         Archivo     Era           Rev  Palabras    TTR  Var_Sintax  %_del_Total
+puntocero46.json Post-IA    Punto Cero       899 0.4727       18.75     2.611550
+    upal_13.json Post-IA Orbis Tertius      1217 0.4634       25.47     2.864001
+puntocero47.json Post-IA    Punto Cero      1963 0.4452       19.39     4.187287
+    upal_14.json Post-IA Orbis Tertius      1329 0.4063       29.27     2.518620
+     busq54.json Post-IA      Busqueda       849 0.4912       14.27     1.504226
+puntocero48.json Post-IA    Punto Cero       958 0.4562       21.32     1.916613
+    upal_15.json Post-IA Orbis Tertius      1875 0.3819       23.50     3.465676
+     busq55.json Post-IA      Busqueda       766 0.5157       17.02     1.616989
+puntocero49.json Post-IA    Punto Cero       967 0.4364       17.95     2.624437
+    upal_16.json Post-IA Orbis Tertius      1504 0.4016       24.31     2.752361
+     busq56.json Post-IA      Busqueda      1160 0.4310       20.33     2.263459
+puntocero50.json Post-IA    Punto Cero      1272 0.4316       15.94     2.220515
+    upal_17.json Post-IA Orbis Tertius      1616 0.4455       28.59     2.892584
+     busq57.json Post-IA      Busqueda      1443 0.4352       22.49     2.814182
+puntocero51.json Post-IA    Punto Cero      1232 0.4781       15.93     3.009208
+    upal_18.json Post-IA Orbis Tertius      1517 0.5030       17.42     3.111029
+     busq58.json Post-IA      Busqueda      1208 0.4892       16.62     2.142224
+     busq49.json  Pre-IA      Busqueda       816 0.4926       16.01     1.682370
+puntocero34.json  Pre-IA    Punto Cero       763 0.5085       13.54     3.419531
+     upal_1.json  Pre-IA Orbis Tertius      1454 0.4044       24.92     2.396216
+puntocero35.json  Pre-IA    Punto Cero       631 0.4342       25.62     1.401880
+     upal_2.json  Pre-IA Orbis Tertius      1379 0.4249       33.30     4.498010
+     busq51.json  Pre-IA      Busqueda       989 0.4803       27.02     2.173817
+puntocero36.json  Pre-IA    Punto Cero       520 0.5135       31.59     1.842273
+     upal_3.json  Pre-IA Orbis Tertius      1631 0.4243       18.98     3.073531
+     busq52.json  Pre-IA      Busqueda       863 0.4577       27.93     1.656494
+     upal_4.json  Pre-IA Orbis Tertius      1937 0.3185       25.54     2.525984
+puntocero38.json  Pre-IA    Punto Cero       693 0.4113       14.43     2.047207
+     upal_5.json  Pre-IA Orbis Tertius      1477 0.4191       24.01     3.446104
+puntocero39.json  Pre-IA    Punto Cero       439 0.5376       31.78     1.440052
+     upal_6.json  Pre-IA Orbis Tertius      1567 0.3657       31.20     2.156531
+puntocero40.json  Pre-IA    Punto Cero       968 0.4411       20.35     2.574331
+     upal_7.json  Pre-IA Orbis Tertius      1020 0.4735       16.27     2.608095
+puntocero41.json  Pre-IA    Punto Cero       717 0.4923       20.75     3.038007
+     upal_8.json  Pre-IA Orbis Tertius       717 0.4826       16.23     2.711288
+     busq53.json  Pre-IA      Busqueda       605 0.6149       17.84     1.260338
+puntocero42.json  Pre-IA    Punto Cero       679 0.4197       30.16     1.935962
+     upal_9.json  Pre-IA Orbis Tertius       854 0.4906       28.36     3.544892
+puntocero43.json  Pre-IA    Punto Cero       878 0.4624       19.58     1.776968
+    upal_10.json  Pre-IA Orbis Tertius       736 0.4674       31.51     2.683487
+puntocero44.json  Pre-IA    Punto Cero       760 0.4632       13.02     1.779401
+    upal_11.json  Pre-IA Orbis Tertius      1043 0.4564       32.51     3.277401
+puntocero45.json  Pre-IA    Punto Cero       905 0.4530       18.93     1.842727
+    upal_12.json  Pre-IA Orbis Tertius       959 0.4505       18.81     2.855101
+..........................................................................................
+
+>>> SECCIÓN: INTRODUCCION
+------------------------
+COMPARATIVA POR REVISTA Y ERA (DENSIDAD Y RIQUEZA):
+                      S_Density               S_TTR                S_Std           
+                           mean       std      mean       std       mean        std
+Revista       Era                                                                  
+Busqueda      Post-IA  6.829629  3.107129  0.295560  0.044373  26.130000   6.890040
+              Pre-IA   7.325931  2.060553  0.304125  0.039452  29.835000  12.175192
+Orbis Tertius Post-IA  8.388568  2.470429  0.284300  0.029903  28.570000   7.077047
+              Pre-IA   8.467346  2.867516  0.299658  0.057161  28.666667   8.631026
+Punto Cero    Post-IA  9.676997  2.499396  0.278000  0.029605  18.608333   3.562552
+              Pre-IA   6.782856  2.330096  0.324609  0.065692  19.620000   5.736563
+
+VARIACIÓN DE PESO ESTRUCTURAL (Post-IA vs Pre-IA):
+Revista: Busqueda
+  * Cambio en Peso Relativo: -0.50% del total del artículo.
+  * Variación de Riqueza (TTR): -2.82%.
+Revista: Orbis Tertius
+  * Cambio en Peso Relativo: -0.08% del total del artículo.
+  * Variación de Riqueza (TTR): -5.13%.
+Revista: Punto Cero
+  * Cambio en Peso Relativo: +2.89% del total del artículo.
+  * Variación de Riqueza (TTR): -14.36%.
+
+TABLA RESUMEN GLOBAL: SECCIÓN INTRODUCCION
+----------------------------------------
+Métrica                   |     Pre-IA |    Post-IA |       Diff | Cambio %
+---------------------------------------------------------------------------
+TTR (Riqueza)             |     0.3105 |     0.2854 |    -0.0251 |   -8.08%
+Std (Sintaxis)            |    25.1541 |    24.3365 |    -0.8176 |   -3.25%
+Peso Estructural          |     7.6120% |     8.3848% |    +0.7728 |  +10.15%
+
+================================================================================
+DESGLOSE INDIVIDUAL DE DOCUMENTOS (Sección Introduccion):
+         Archivo     Era           Rev  Palabras    TTR  Var_Sintax  %_del_Total
+puntocero46.json Post-IA    Punto Cero      2953 0.2963       17.81     8.578317
+    upal_13.json Post-IA Orbis Tertius      4000 0.3105       30.97     9.413315
+puntocero47.json Post-IA    Punto Cero      2934 0.3016       14.45     6.258532
+    upal_14.json Post-IA Orbis Tertius      3128 0.2705       39.81     5.927947
+     busq54.json Post-IA      Busqueda      2106 0.3381       19.20     3.731330
+puntocero48.json Post-IA    Punto Cero      4267 0.2983       18.33     8.536732
+    upal_15.json Post-IA Orbis Tertius      4913 0.2701       32.30     9.080995
+     busq55.json Post-IA      Busqueda      2405 0.3360       23.75     5.076839
+puntocero49.json Post-IA    Punto Cero      5007 0.2516       24.93    13.588992
+    upal_16.json Post-IA Orbis Tertius      2646 0.3186       24.19     4.842252
+     busq56.json Post-IA      Busqueda      6109 0.2308       25.14    11.920233
+puntocero50.json Post-IA    Punto Cero      6231 0.2306       19.63    10.877383
+    upal_17.json Post-IA Orbis Tertius      6309 0.2390       21.42    11.292892
+     busq57.json Post-IA      Busqueda      3423 0.2805       37.69     6.675638
+puntocero51.json Post-IA    Punto Cero      4185 0.2896       16.50    10.222027
+    upal_18.json Post-IA Orbis Tertius      4766 0.2971       22.73     9.774004
+     busq58.json Post-IA      Busqueda      3803 0.2924       24.87     6.744104
+     busq49.json  Pre-IA      Busqueda      2649 0.3058       46.28     5.461518
+puntocero34.json  Pre-IA    Punto Cero       374 0.4706        8.92     1.676153
+     upal_1.json  Pre-IA Orbis Tertius      7719 0.2369       27.39    12.721040
+puntocero35.json  Pre-IA    Punto Cero      2880 0.2712       19.41     6.398436
+     upal_2.json  Pre-IA Orbis Tertius      2907 0.3437       43.36     9.482028
+     busq51.json  Pre-IA      Busqueda      4547 0.2580       24.66     9.994285
+puntocero36.json  Pre-IA    Punto Cero      1309 0.3858       18.35     4.637568
+     upal_3.json  Pre-IA Orbis Tertius      3468 0.3117       26.38     6.535258
+     busq52.json  Pre-IA      Busqueda      4104 0.2985       30.68     7.877462
+     upal_4.json  Pre-IA Orbis Tertius      6819 0.2228       26.27     8.892453
+puntocero38.json  Pre-IA    Punto Cero      2454 0.2987       16.06     7.249417
+     upal_5.json  Pre-IA Orbis Tertius      4463 0.2944       23.83    10.412972
+puntocero39.json  Pre-IA    Punto Cero      1705 0.3525       24.97     5.592915
+     upal_6.json  Pre-IA Orbis Tertius      9199 0.1970       32.14    12.659813
+puntocero40.json  Pre-IA    Punto Cero      2315 0.3253       28.76     6.156587
+     upal_7.json  Pre-IA Orbis Tertius      1639 0.3496       33.38     4.190851
+puntocero41.json  Pre-IA    Punto Cero      1728 0.3623       26.77     7.321724
+     upal_8.json  Pre-IA Orbis Tertius      2800 0.2921       19.64    10.588013
+     busq53.json  Pre-IA      Busqueda      2866 0.3542       17.72     5.970460
+puntocero42.json  Pre-IA    Punto Cero      3029 0.2380       16.02     8.636273
+     upal_9.json  Pre-IA Orbis Tertius      1752 0.3345       25.79     7.272425
+puntocero43.json  Pre-IA    Punto Cero      3834 0.2989       17.10     7.759563
+    upal_10.json  Pre-IA Orbis Tertius      2265 0.2852       44.88     8.258286
+puntocero44.json  Pre-IA    Punto Cero      3797 0.3045       16.76     8.889982
+    upal_11.json  Pre-IA Orbis Tertius      1979 0.3396       25.28     6.218577
+puntocero45.json  Pre-IA    Punto Cero      5055 0.2629       22.70    10.292800
+    upal_12.json  Pre-IA Orbis Tertius      1470 0.3884       15.66     4.376433
+..........................................................................................
+
+>>> SECCIÓN: METODOS
+--------------
+COMPARATIVA POR REVISTA Y ERA (DENSIDAD Y RIQUEZA):
+                       S_Density               S_TTR                S_Std          
+                            mean       std      mean       std       mean       std
+Revista       Era                                                                  
+Busqueda      Post-IA   5.818105  4.350774  0.275980  0.061071  24.854000  3.324174
+              Pre-IA    8.926604  8.912008  0.293367  0.139610  25.846667  3.714692
+Orbis Tertius Post-IA   8.595890  7.597222  0.286083  0.121357  24.575000  7.481954
+              Pre-IA    6.593365  4.020857  0.316067  0.107257  22.818889  8.756350
+Punto Cero    Post-IA   7.823895  4.848914  0.283750  0.040910  16.353333  2.913566
+              Pre-IA   10.050171  8.593985  0.315291  0.121532  22.042727  6.925878
+
+VARIACIÓN DE PESO ESTRUCTURAL (Post-IA vs Pre-IA):
+Revista: Busqueda
+  * Cambio en Peso Relativo: -3.11% del total del artículo.
+  * Variación de Riqueza (TTR): -5.93%.
+Revista: Orbis Tertius
+  * Cambio en Peso Relativo: +2.00% del total del artículo.
+  * Variación de Riqueza (TTR): -9.49%.
+Revista: Punto Cero
+  * Cambio en Peso Relativo: -2.23% del total del artículo.
+  * Variación de Riqueza (TTR): -10.00%.
+
+TABLA RESUMEN GLOBAL: SECCIÓN METODOS
+----------------------------------------
+Métrica                   |     Pre-IA |    Post-IA |       Diff | Cambio %
+---------------------------------------------------------------------------
+TTR (Riqueza)             |     0.3127 |     0.2823 |    -0.0304 |   -9.74%
+Std (Sintaxis)            |    22.8426 |    21.7553 |    -1.0873 |   -4.76%
+Peso Estructural          |     8.5510% |     7.5064% |    -1.0445 |  -12.22%
+
+================================================================================
+DESGLOSE INDIVIDUAL DE DOCUMENTOS (Sección Metodos):
+         Archivo     Era           Rev  Palabras    TTR  Var_Sintax  %_del_Total
+puntocero46.json Post-IA    Punto Cero      1759 0.3218       20.70     5.109807
+    upal_13.json Post-IA Orbis Tertius       614 0.3616       15.62     1.444944
+puntocero47.json Post-IA    Punto Cero      2415 0.2961       13.84     5.151451
+    upal_14.json Post-IA Orbis Tertius       362 0.4945       33.37     0.686035
+     busq54.json Post-IA      Busqueda      2315 0.2743       21.02     4.101628
+puntocero48.json Post-IA    Punto Cero      4609 0.2547       18.81     9.220951
+    upal_15.json Post-IA Orbis Tertius      3993 0.2422       33.54     7.380503
+     busq55.json Post-IA      Busqueda      1728 0.3050       28.49     3.647724
+puntocero49.json Post-IA    Punto Cero      1744 0.3366       15.52     4.733214
+    upal_16.json Post-IA Orbis Tertius      3636 0.2533       20.40     6.653978
+     busq56.json Post-IA      Busqueda      6744 0.1891       23.40    13.159281
+puntocero50.json Post-IA    Punto Cero      3207 0.2604       16.13     5.598422
+    upal_17.json Post-IA Orbis Tertius     10650 0.1854       24.89    19.063132
+     busq57.json Post-IA      Busqueda      3136 0.2570       23.15     6.115922
+puntocero51.json Post-IA    Punto Cero      7013 0.2329       13.12    17.129528
+    upal_18.json Post-IA Orbis Tertius      7971 0.1795       19.63    16.346745
+     busq58.json Post-IA      Busqueda      1165 0.3545       28.21     2.065969
+     busq49.json  Pre-IA      Busqueda      9118 0.1892       21.82    18.798837
+puntocero34.json  Pre-IA    Punto Cero      1023 0.3871       20.93     4.584771
+     upal_1.json  Pre-IA Orbis Tertius      5677 0.2265       17.12     9.355790
+puntocero35.json  Pre-IA    Punto Cero     10584 0.1668       26.22    23.514252
+     upal_2.json  Pre-IA Orbis Tertius      2473 0.2402       40.06     8.066410
+     busq51.json  Pre-IA      Busqueda      2960 0.2389       29.14     6.506066
+puntocero36.json  Pre-IA    Punto Cero      5935 0.1889       23.06    21.026713
+     upal_3.json  Pre-IA Orbis Tertius      2333 0.2983       22.67     4.396412
+puntocero38.json  Pre-IA    Punto Cero      2219 0.2551       11.33     6.555198
+     upal_5.json  Pre-IA Orbis Tertius      3130 0.2696       24.89     7.302846
+puntocero39.json  Pre-IA    Punto Cero       700 0.4214       28.26     2.296211
+puntocero40.json  Pre-IA    Punto Cero      7699 0.2161       21.99    20.474975
+     upal_7.json  Pre-IA Orbis Tertius      2154 0.2604       28.68     5.507684
+puntocero41.json  Pre-IA    Punto Cero       492 0.4858       36.04     2.084657
+     upal_8.json  Pre-IA Orbis Tertius       310 0.5000        9.14     1.172244
+     busq53.json  Pre-IA      Busqueda       708 0.4520       26.58     1.474908
+puntocero42.json  Pre-IA    Punto Cero      3364 0.2999       24.81     9.591424
+     upal_9.json  Pre-IA Orbis Tertius       159 0.5031       19.09     0.659998
+puntocero43.json  Pre-IA    Punto Cero       342 0.5058       19.55     0.692168
+puntocero44.json  Pre-IA    Punto Cero      1605 0.3421       14.29     3.757814
+    upal_11.json  Pre-IA Orbis Tertius      3368 0.2833       26.45    10.583208
+puntocero45.json  Pre-IA    Punto Cero      7845 0.1992       15.99    15.973693
+    upal_12.json  Pre-IA Orbis Tertius      4130 0.2632       17.27    12.295692
+..........................................................................................
+
+>>> SECCIÓN: CONCLUSION
+--------------------
+COMPARATIVA POR REVISTA Y ERA (DENSIDAD Y RIQUEZA):
+                      S_Density               S_TTR                S_Std           
+                           mean       std      mean       std       mean        std
+Revista       Era                                                                  
+Busqueda      Post-IA  4.828535  1.389760  0.308360  0.039493  22.690000   9.559825
+              Pre-IA   4.987034  0.718746  0.310075  0.054867  28.445000   8.941091
+Orbis Tertius Post-IA  5.720211  1.630615  0.291000  0.039678  27.541667  12.071428
+              Pre-IA   4.539304  2.138741  0.332275  0.069342  26.108333   8.249606
+Punto Cero    Post-IA  4.364019  2.593440  0.341950  0.034499  14.631667   2.171059
+              Pre-IA   4.510937  2.136687  0.379709  0.068626  19.323636   4.714120
+
+VARIACIÓN DE PESO ESTRUCTURAL (Post-IA vs Pre-IA):
+Revista: Busqueda
+  * Cambio en Peso Relativo: -0.16% del total del artículo.
+  * Variación de Riqueza (TTR): -0.55%.
+Revista: Orbis Tertius
+  * Cambio en Peso Relativo: +1.18% del total del artículo.
+  * Variación de Riqueza (TTR): -12.42%.
+Revista: Punto Cero
+  * Cambio en Peso Relativo: -0.15% del total del artículo.
+  * Variación de Riqueza (TTR): -9.94%.
+
+TABLA RESUMEN GLOBAL: SECCIÓN CONCLUSION
+----------------------------------------
+Métrica                   |     Pre-IA |    Post-IA |       Diff | Cambio %
+---------------------------------------------------------------------------
+TTR (Riqueza)             |     0.3483 |     0.3141 |    -0.0342 |   -9.83%
+Std (Sintaxis)            |    23.6904 |    21.5582 |    -2.1321 |   -9.00%
+Peso Estructural          |     4.5941% |     4.9793% |    +0.3852 |   +8.39%
+
+================================================================================
+DESGLOSE INDIVIDUAL DE DOCUMENTOS (Sección Conclusion):
+         Archivo     Era           Rev  Palabras    TTR  Var_Sintax  %_del_Total
+puntocero46.json Post-IA    Punto Cero      2056 0.3084       13.45     5.972577
+    upal_13.json Post-IA Orbis Tertius      2476 0.3041       36.06     5.826842
+puntocero47.json Post-IA    Punto Cero      1105 0.3801       17.09     2.357082
+    upal_14.json Post-IA Orbis Tertius      2346 0.3188       24.43     4.445961
+     busq54.json Post-IA      Busqueda      2578 0.3064       17.36     4.567602
+puntocero48.json Post-IA    Punto Cero      1498 0.3491       15.43     2.996959
+    upal_15.json Post-IA Orbis Tertius      1947 0.3482       45.82     3.598758
+     busq55.json Post-IA      Busqueda      1876 0.3625       33.73     3.960145
+puntocero49.json Post-IA    Punto Cero       906 0.3830       10.88     2.458883
+    upal_16.json Post-IA Orbis Tertius      4118 0.2424       28.78     7.536052
+     busq56.json Post-IA      Busqueda      3530 0.2510       16.39     6.887939
+puntocero50.json Post-IA    Punto Cero      1994 0.3265       15.54     3.480902
+    upal_17.json Post-IA Orbis Tertius      2949 0.2604       15.34     5.278608
+     busq57.json Post-IA      Busqueda      1696 0.3107       32.35     3.307590
+puntocero51.json Post-IA    Punto Cero      3651 0.3046       15.40     8.917711
+    upal_18.json Post-IA Orbis Tertius      3723 0.2721       14.82     7.635044
+     busq58.json Post-IA      Busqueda      3056 0.3112       13.62     5.419401
+     busq49.json  Pre-IA      Busqueda      2719 0.2773       28.90     5.605839
+puntocero34.json  Pre-IA    Punto Cero       425 0.4682       16.21     1.904719
+     upal_1.json  Pre-IA Orbis Tertius      4853 0.2415       28.48     7.997825
+puntocero35.json  Pre-IA    Punto Cero      2220 0.3342       26.91     4.932128
+     upal_2.json  Pre-IA Orbis Tertius       769 0.4057       31.04     2.508318
+     busq51.json  Pre-IA      Busqueda      2540 0.2571       27.37     5.582908
+puntocero36.json  Pre-IA    Punto Cero       750 0.4667       20.27     2.657125
+     upal_3.json  Pre-IA Orbis Tertius      1914 0.3260       24.64     3.606829
+     busq52.json  Pre-IA      Busqueda      2382 0.3258       39.67     4.572152
+     upal_4.json  Pre-IA Orbis Tertius      4459 0.2386       36.51     5.814848
+puntocero38.json  Pre-IA    Punto Cero      2529 0.2954       10.32     7.470976
+     upal_5.json  Pre-IA Orbis Tertius      2878 0.2867       40.40     6.714886
+puntocero39.json  Pre-IA    Punto Cero      2220 0.3428       23.52     7.282270
+     upal_6.json  Pre-IA Orbis Tertius      4354 0.2460       25.34     5.992045
+puntocero40.json  Pre-IA    Punto Cero      1495 0.3779       15.16     3.975852
+     upal_7.json  Pre-IA Orbis Tertius       499 0.4369       16.43     1.275921
+puntocero41.json  Pre-IA    Punto Cero       997 0.4193       18.87     4.224397
+     upal_8.json  Pre-IA Orbis Tertius       903 0.3721       16.16     3.414634
+     busq53.json  Pre-IA      Busqueda      2010 0.3801       17.84     4.187238
+puntocero42.json  Pre-IA    Punto Cero       254 0.4843       22.41     0.724204
+     upal_9.json  Pre-IA Orbis Tertius       610 0.4033       22.04     2.532066
+puntocero43.json  Pre-IA    Punto Cero      2418 0.3304       23.33     4.893746
+    upal_10.json  Pre-IA Orbis Tertius      1925 0.3060       25.03     7.018631
+puntocero44.json  Pre-IA    Punto Cero      2728 0.3061       15.84     6.387113
+    upal_11.json  Pre-IA Orbis Tertius      1502 0.3415       33.12     4.719708
+puntocero45.json  Pre-IA    Punto Cero      2538 0.3515       19.72     5.167780
+    upal_12.json  Pre-IA Orbis Tertius       966 0.3830       14.11     2.875942
+..........................................................................................
+
+>>> SECCIÓN: REFERENCIAS
+----------------------
+COMPARATIVA POR REVISTA Y ERA (DENSIDAD Y RIQUEZA):
+                      S_Density               S_TTR               S_Std          
+                           mean       std      mean       std      mean       std
+Revista       Era                                                                
+Busqueda      Post-IA  7.228267  3.337583  0.410040  0.045502  7.736000  1.626324
+              Pre-IA   5.034370  2.064839  0.416100  0.035187  7.097500  1.999023
+Orbis Tertius Post-IA  8.896655  3.134214  0.407467  0.030033  9.115000  1.112021
+              Pre-IA   6.393174  2.374637  0.454633  0.053743  9.186667  1.604269
+Punto Cero    Post-IA  9.686612  1.117413  0.428817  0.020326  7.436667  0.847459
+              Pre-IA   6.316315  1.585381  0.465591  0.055934  8.074545  2.359925
+
+VARIACIÓN DE PESO ESTRUCTURAL (Post-IA vs Pre-IA):
+Revista: Busqueda
+  * Cambio en Peso Relativo: +2.19% del total del artículo.
+  * Variación de Riqueza (TTR): -1.46%.
+Revista: Orbis Tertius
+  * Cambio en Peso Relativo: +2.50% del total del artículo.
+  * Variación de Riqueza (TTR): -10.37%.
+Revista: Punto Cero
+  * Cambio en Peso Relativo: +3.37% del total del artículo.
+  * Variación de Riqueza (TTR): -7.90%.
+
+TABLA RESUMEN GLOBAL: SECCIÓN REFERENCIAS
+----------------------------------------
+Métrica                   |     Pre-IA |    Post-IA |       Diff | Cambio %
+---------------------------------------------------------------------------
+TTR (Riqueza)             |     0.4534 |     0.4158 |    -0.0376 |   -8.30%
+Std (Sintaxis)            |     8.4241 |     8.1171 |    -0.3070 |   -3.64%
+Peso Estructural          |     6.1606% |     8.6848% |    +2.5242 |  +40.97%
+
+================================================================================
+DESGLOSE INDIVIDUAL DE DOCUMENTOS (Sección Referencias):
+         Archivo     Era           Rev  Palabras    TTR  Var_Sintax  %_del_Total
+puntocero46.json Post-IA    Punto Cero      3501 0.4536        7.68    10.170230
+    upal_13.json Post-IA Orbis Tertius      4276 0.3931        7.36    10.062834
+puntocero47.json Post-IA    Punto Cero      3985 0.4053        5.91     8.500427
+    upal_14.json Post-IA Orbis Tertius      2572 0.4250        8.26     4.874259
+     busq54.json Post-IA      Busqueda      3053 0.4379        8.17     5.409188
+puntocero48.json Post-IA    Punto Cero      5662 0.4052        8.34    11.327625
+    upal_15.json Post-IA Orbis Tertius      7267 0.3674       10.41    13.432036
+     busq55.json Post-IA      Busqueda      2097 0.4654       10.12     4.426666
+puntocero49.json Post-IA    Punto Cero      3365 0.4377        7.78     9.132606
+    upal_16.json Post-IA Orbis Tertius      3892 0.4016        9.60     7.122465
+     busq56.json Post-IA      Busqueda      5681 0.3471        5.79    11.085094
+puntocero50.json Post-IA    Punto Cero      4938 0.4263        7.82     8.620208
+    upal_17.json Post-IA Orbis Tertius      6104 0.4020        9.77    10.925949
+     busq57.json Post-IA      Busqueda      2354 0.4116        6.78     4.590842
+puntocero51.json Post-IA    Punto Cero      4245 0.4448        7.09    10.368579
+    upal_18.json Post-IA Orbis Tertius      3395 0.4557        9.29     6.962389
+     busq58.json Post-IA      Busqueda      5994 0.3882        7.82    10.629544
+     busq49.json  Pre-IA      Busqueda      2113 0.4217        7.01     4.356432
+puntocero34.json  Pre-IA    Punto Cero      1283 0.4934       12.27     5.750011
+     upal_1.json  Pre-IA Orbis Tertius      3313 0.3785        9.43     5.459879
+puntocero35.json  Pre-IA    Punto Cero      2259 0.4653        6.22     5.018773
+     upal_2.json  Pre-IA Orbis Tertius      2766 0.4537       11.74     9.022115
+     busq51.json  Pre-IA      Busqueda      3686 0.3749        9.94     8.101811
+puntocero36.json  Pre-IA    Punto Cero      1256 0.5860        9.48     4.449798
+     upal_3.json  Pre-IA Orbis Tertius      2382 0.4442        9.36     4.488750
+     busq52.json  Pre-IA      Busqueda      1905 0.4079        5.49     3.656570
+     upal_4.json  Pre-IA Orbis Tertius      2243 0.4048        8.05     2.925029
+puntocero38.json  Pre-IA    Punto Cero      1830 0.4847        9.20     5.406044
+     upal_5.json  Pre-IA Orbis Tertius      1964 0.5224        9.80     4.582361
+puntocero39.json  Pre-IA    Punto Cero      1800 0.4822        9.44     5.904543
+     upal_6.json  Pre-IA Orbis Tertius      3710 0.3765        5.97     5.105762
+puntocero40.json  Pre-IA    Punto Cero      3624 0.3659       11.21     9.637785
+     upal_7.json  Pre-IA Orbis Tertius      1990 0.5387       10.00     5.088343
+puntocero41.json  Pre-IA    Punto Cero      1042 0.5000        5.99     4.415067
+     upal_8.json  Pre-IA Orbis Tertius      1932 0.5233       11.11     7.305729
+     busq53.json  Pre-IA      Busqueda      1931 0.4599        5.95     4.022665
+puntocero42.json  Pre-IA    Punto Cero      2728 0.4216        7.42     7.778063
+     upal_9.json  Pre-IA Orbis Tertius      2764 0.4635        8.76    11.473164
+puntocero43.json  Pre-IA    Punto Cero      3329 0.4257        5.58     6.737503
+    upal_10.json  Pre-IA Orbis Tertius      1519 0.4707       10.13     5.538338
+puntocero44.json  Pre-IA    Punto Cero      3191 0.4403        5.73     7.471143
+    upal_11.json  Pre-IA Orbis Tertius      2616 0.4320        7.18     8.220211
+puntocero45.json  Pre-IA    Punto Cero      3394 0.4564        6.28     6.910735
+    upal_12.json  Pre-IA Orbis Tertius      2522 0.4473        8.71     7.508410
+..........................................................................................
+
+>>> SECCIÓN: MARCO
+----------
+COMPARATIVA POR REVISTA Y ERA (DENSIDAD Y RIQUEZA):
+                       S_Density                S_TTR                S_Std           
+                            mean        std      mean       std       mean        std
+Revista       Era                                                                    
+Busqueda      Post-IA  10.010366  10.961996  0.312150  0.136755  23.720000   9.758097
+              Pre-IA   21.374889  13.364671  0.200825  0.042056  28.875000  11.954147
+Orbis Tertius Post-IA   2.798479   0.885482  0.340400  0.040799  15.326667   1.702420
+              Pre-IA   11.625906   4.961228  0.257883  0.072172  25.268333   6.169491
+Punto Cero    Post-IA   2.537188   2.632829  0.395367  0.090489  37.083333  23.361422
+              Pre-IA    5.559713   2.386370  0.301675  0.088246  19.067500   6.026610
+
+VARIACIÓN DE PESO ESTRUCTURAL (Post-IA vs Pre-IA):
+Revista: Busqueda
+  * Cambio en Peso Relativo: -11.36% del total del artículo.
+  * Variación de Riqueza (TTR): +55.43%.
+Revista: Orbis Tertius
+  * Cambio en Peso Relativo: -8.83% del total del artículo.
+  * Variación de Riqueza (TTR): +32.00%.
+Revista: Punto Cero
+  * Cambio en Peso Relativo: -3.02% del total del artículo.
+  * Variación de Riqueza (TTR): +31.06%.
+
+TABLA RESUMEN GLOBAL: SECCIÓN MARCO
+----------------------------------------
+Métrica                   |     Pre-IA |    Post-IA |       Diff | Cambio %
+---------------------------------------------------------------------------
+TTR (Riqueza)             |     0.2541 |     0.3456 |    +0.0915 |  +36.01%
+Std (Sintaxis)            |    24.5271 |    25.2110 |    +0.6839 |   +2.79%
+Peso Estructural          |    12.6781% |     5.6048% |    -7.0733 |  -55.79%
+
+================================================================================
+DESGLOSE INDIVIDUAL DE DOCUMENTOS (Sección Marco):
+         Archivo     Era           Rev  Palabras    TTR  Var_Sintax  %_del_Total
+puntocero46.json Post-IA    Punto Cero       440 0.4432       63.93     1.278178
+puntocero47.json Post-IA    Punto Cero      2608 0.2910       25.94     5.563140
+puntocero48.json Post-IA    Punto Cero       385 0.4519       21.38     0.770246
+     busq55.json Post-IA      Busqueda       488 0.4836       32.15     1.030144
+    upal_16.json Post-IA Orbis Tertius      1855 0.2933       17.29     3.394700
+     busq56.json Post-IA      Busqueda      4693 0.2414       16.76     9.157252
+    upal_17.json Post-IA Orbis Tertius       995 0.3648       14.26     1.781016
+     busq57.json Post-IA      Busqueda     13162 0.1706       32.07    25.668929
+    upal_18.json Post-IA Orbis Tertius      1570 0.3631       14.43     3.219720
+     busq58.json Post-IA      Busqueda      2360 0.3530       13.90     4.185139
+     busq49.json  Pre-IA      Busqueda      4627 0.2436       24.02     9.539616
+puntocero34.json  Pre-IA    Punto Cero      1530 0.3516       27.31     6.856989
+     upal_1.json  Pre-IA Orbis Tertius      7242 0.2096       31.38    11.934936
+     upal_2.json  Pre-IA Orbis Tertius      5336 0.2672       19.21    17.404919
+     busq51.json  Pre-IA      Busqueda     17560 0.1435       23.02    38.596800
+     upal_3.json  Pre-IA Orbis Tertius      5894 0.2570       32.29    11.106923
+     busq52.json  Pre-IA      Busqueda      6343 0.2146       46.75    12.175131
+     upal_4.json  Pre-IA Orbis Tertius      7642 0.1873       28.26     9.965703
+puntocero38.json  Pre-IA    Punto Cero      1695 0.1988       13.07     5.007238
+     upal_5.json  Pre-IA Orbis Tertius      1453 0.3923       18.32     3.390107
+puntocero40.json  Pre-IA    Punto Cero       927 0.3948       19.07     2.465294
+     upal_7.json  Pre-IA Orbis Tertius      6239 0.2339       22.15    15.952850
+     busq53.json  Pre-IA      Busqueda     12091 0.2016       21.71    25.188009
+puntocero43.json  Pre-IA    Punto Cero      3908 0.2615       16.82     7.909330
+..........................................................................................
+
+>>> SECCIÓN: DISCUSION
+------------------
+COMPARATIVA POR REVISTA Y ERA (DENSIDAD Y RIQUEZA):
+                       S_Density               S_TTR                S_Std           
+                            mean       std      mean       std       mean        std
+Revista       Era                                                                   
+Busqueda      Post-IA   5.552111  2.808173  0.243975  0.083392  25.320000  10.930840
+              Pre-IA    1.047915  0.934122  0.447000  0.071514  20.930000  10.626777
+Orbis Tertius Post-IA   4.810674  2.592226  0.325180  0.066239  25.722000   4.689261
+              Pre-IA    6.241333  4.793657  0.337491  0.071599  24.638182   7.632571
+Punto Cero    Post-IA  12.886175  5.796469  0.251150  0.050549  17.133333   1.082916
+              Pre-IA    6.942990  5.658973  0.336457  0.126661  16.727143   2.213043
+
+VARIACIÓN DE PESO ESTRUCTURAL (Post-IA vs Pre-IA):
+Revista: Busqueda
+  * Cambio en Peso Relativo: +4.50% del total del artículo.
+  * Variación de Riqueza (TTR): -45.42%.
+Revista: Orbis Tertius
+  * Cambio en Peso Relativo: -1.43% del total del artículo.
+  * Variación de Riqueza (TTR): -3.65%.
+Revista: Punto Cero
+  * Cambio en Peso Relativo: +5.94% del total del artículo.
+  * Variación de Riqueza (TTR): -25.35%.
+
+TABLA RESUMEN GLOBAL: SECCIÓN DISCUSION
+----------------------------------------
+Métrica                   |     Pre-IA |    Post-IA |       Diff | Cambio %
+---------------------------------------------------------------------------
+TTR (Riqueza)             |     0.3528 |     0.2739 |    -0.0789 |  -22.36%
+Std (Sintaxis)            |    21.4714 |    22.1793 |    +0.7079 |   +3.30%
+Peso Estructural          |     5.7333% |     8.2386% |    +2.5053 |  +43.70%
+
+================================================================================
+DESGLOSE INDIVIDUAL DE DOCUMENTOS (Sección Discusion):
+         Archivo     Era           Rev  Palabras    TTR  Var_Sintax  %_del_Total
+puntocero46.json Post-IA    Punto Cero      2143 0.3150       17.08     6.225308
+    upal_13.json Post-IA Orbis Tertius       942 0.4183       28.36     2.216836
+puntocero47.json Post-IA    Punto Cero      6965 0.2313       17.10    14.857082
+     busq54.json Post-IA      Busqueda      3601 0.1666       20.07     6.380114
+puntocero48.json Post-IA    Punto Cero      8598 0.2260       17.86    17.201504
+    upal_15.json Post-IA Orbis Tertius      4103 0.2325       28.42     7.583823
+     busq55.json Post-IA      Busqueda      4344 0.1897       26.77     9.169974
+puntocero49.json Post-IA    Punto Cero      3735 0.2544       16.17    10.136786
+    upal_16.json Post-IA Orbis Tertius      1565 0.3348       28.59     2.863992
+puntocero50.json Post-IA    Punto Cero     12091 0.1792       18.77    21.107115
+    upal_17.json Post-IA Orbis Tertius      2128 0.3116       25.61     3.809046
+     busq57.json Post-IA      Busqueda      1711 0.2694       39.90     3.336844
+puntocero51.json Post-IA    Punto Cero      3189 0.3010       15.82     7.789258
+    upal_18.json Post-IA Orbis Tertius      3696 0.3287       17.63     7.579673
+     busq58.json Post-IA      Busqueda      1873 0.3502       14.54     3.321511
+     busq49.json  Pre-IA      Busqueda      1031 0.3647       30.35     2.125642
+     upal_1.json  Pre-IA Orbis Tertius      1466 0.3697       17.65     2.415992
+     upal_2.json  Pre-IA Orbis Tertius      3643 0.2778       28.00    11.882706
+     busq51.json  Pre-IA      Busqueda       249 0.4940       23.03     0.547301
+puntocero36.json  Pre-IA    Punto Cero      2121 0.3178       19.11     7.514348
+     upal_3.json  Pre-IA Orbis Tertius       617 0.4084       22.63     1.162703
+     upal_5.json  Pre-IA Orbis Tertius      1430 0.3455       28.53     3.336444
+puntocero39.json  Pre-IA    Punto Cero       438 0.4749       19.98     1.436772
+     upal_6.json  Pre-IA Orbis Tertius       790 0.4139       18.16     1.087211
+puntocero40.json  Pre-IA    Punto Cero       431 0.4130       16.15     1.146216
+     upal_7.json  Pre-IA Orbis Tertius      2009 0.3937       21.15     5.136925
+puntocero41.json  Pre-IA    Punto Cero       333 0.5015       14.17     1.410957
+     upal_8.json  Pre-IA Orbis Tertius      2376 0.2858       22.99     8.984685
+     busq53.json  Pre-IA      Busqueda       226 0.4823        9.41     0.470804
+     upal_9.json  Pre-IA Orbis Tertius      2207 0.2986       22.90     9.161098
+puntocero43.json  Pre-IA    Punto Cero      6774 0.2090       15.03    13.709775
+    upal_10.json  Pre-IA Orbis Tertius       601 0.4260       22.96     2.191271
+puntocero44.json  Pre-IA    Punto Cero      4229 0.2149       15.09     9.901431
+    upal_11.json  Pre-IA Orbis Tertius      2466 0.2912       20.78     7.748869
+puntocero45.json  Pre-IA    Punto Cero      6621 0.2241       17.56    13.481430
+    upal_12.json  Pre-IA Orbis Tertius      5222 0.2018       45.27    15.546756
+..........................................................................................
+
+>>> SECCIÓN: RESULTADO
+------------------
+COMPARATIVA POR REVISTA Y ERA (DENSIDAD Y RIQUEZA):
+                       S_Density                S_TTR                S_Std           
+                            mean        std      mean       std       mean        std
+Revista       Era                                                                    
+Busqueda      Post-IA   6.809360   3.736740  0.250620  0.043035  19.876000   6.509833
+              Pre-IA    7.485000   5.296739  0.239833  0.054186  18.953333   3.828790
+Orbis Tertius Post-IA   9.300585   3.912378  0.224533  0.029570  33.578333  11.475711
+              Pre-IA    7.721206   7.915621  0.295990  0.137173  27.987000  10.875667
+Punto Cero    Post-IA  18.367316  10.935026  0.222517  0.068733  17.536667   1.515357
+              Pre-IA    8.703979   6.521069  0.295711  0.131606  18.688889   8.135220
+
+VARIACIÓN DE PESO ESTRUCTURAL (Post-IA vs Pre-IA):
+Revista: Busqueda
+  * Cambio en Peso Relativo: -0.68% del total del artículo.
+  * Variación de Riqueza (TTR): +4.50%.
+Revista: Orbis Tertius
+  * Cambio en Peso Relativo: +1.58% del total del artículo.
+  * Variación de Riqueza (TTR): -24.14%.
+Revista: Punto Cero
+  * Cambio en Peso Relativo: +9.66% del total del artículo.
+  * Variación de Riqueza (TTR): -24.75%.
+
+TABLA RESUMEN GLOBAL: SECCIÓN RESULTADO
+----------------------------------------
+Métrica                   |     Pre-IA |    Post-IA |       Diff | Cambio %
+---------------------------------------------------------------------------
+TTR (Riqueza)             |     0.2882 |     0.2315 |    -0.0567 |  -19.68%
+Std (Sintaxis)            |    22.9514 |    23.8865 |    +0.9351 |   +4.07%
+Peso Estructural          |     8.0910% |    11.7679% |    +3.6769 |  +45.44%
+
+================================================================================
+DESGLOSE INDIVIDUAL DE DOCUMENTOS (Sección Resultado):
+         Archivo     Era           Rev  Palabras    TTR  Var_Sintax  %_del_Total
+puntocero46.json Post-IA    Punto Cero      5146 0.2520       17.19    14.948873
+    upal_13.json Post-IA Orbis Tertius      2175 0.2409       25.26     5.118490
+puntocero47.json Post-IA    Punto Cero     15131 0.1636       15.89    32.276024
+    upal_14.json Post-IA Orbis Tertius      7222 0.2071       37.50    13.686584
+     busq54.json Post-IA      Busqueda      3921 0.2224       26.52     6.947077
+puntocero48.json Post-IA    Punto Cero      1778 0.2925       16.95     3.557138
+    upal_15.json Post-IA Orbis Tertius      7208 0.1876       28.52    13.322983
+     busq55.json Post-IA      Busqueda      1895 0.2675       27.32     4.000253
+puntocero49.json Post-IA    Punto Cero      7804 0.1795       20.33    21.180047
+    upal_16.json Post-IA Orbis Tertius      6062 0.2011       33.18    11.093624
+     busq56.json Post-IA      Busqueda      2504 0.2700       14.86     4.885949
+puntocero50.json Post-IA    Punto Cero     16146 0.1446       16.94    28.185881
+    upal_17.json Post-IA Orbis Tertius      2916 0.2551       54.31     5.219539
+     busq57.json Post-IA      Busqueda      6774 0.1922       16.69    13.210859
+puntocero51.json Post-IA    Punto Cero      4117 0.3029       17.92    10.055934
+    upal_18.json Post-IA Orbis Tertius      3590 0.2554       22.70     7.362290
+     busq58.json Post-IA      Busqueda      2821 0.3010       13.99     5.002660
+     busq49.json  Pre-IA      Busqueda      2242 0.2511       22.68     4.622394
+puntocero34.json  Pre-IA    Punto Cero       243 0.5103       23.92     1.089051
+     upal_1.json  Pre-IA Orbis Tertius      3482 0.2286       19.29     5.738394
+     upal_2.json  Pre-IA Orbis Tertius      3587 0.2339       36.52    11.700046
+     busq51.json  Pre-IA      Busqueda      1927 0.2875       19.15     4.235537
+puntocero36.json  Pre-IA    Punto Cero       296 0.5304        8.92     1.048679
+     upal_3.json  Pre-IA Orbis Tertius       491 0.3788       37.07     0.925263
+puntocero38.json  Pre-IA    Punto Cero      1332 0.2245       11.61     3.934891
+     upal_5.json  Pre-IA Orbis Tertius      2160 0.2310       38.83     5.039664
+puntocero39.json  Pre-IA    Punto Cero      3283 0.2150       34.71    10.769231
+     upal_6.json  Pre-IA Orbis Tertius      6686 0.2143       25.48     9.201382
+puntocero40.json  Pre-IA    Punto Cero      1772 0.2861       15.68     4.712515
+     upal_7.json  Pre-IA Orbis Tertius       309 0.4660       45.47     0.790099
+puntocero41.json  Pre-IA    Punto Cero      3247 0.2741       12.58    13.757892
+     upal_8.json  Pre-IA Orbis Tertius      6852 0.1467       19.60    25.910380
+     busq53.json  Pre-IA      Busqueda      6527 0.1809       15.03    13.597067
+     upal_9.json  Pre-IA Orbis Tertius       791 0.2845       15.09     3.283384
+puntocero43.json  Pre-IA    Punto Cero      3992 0.2402       25.01     8.079336
+puntocero44.json  Pre-IA    Punto Cero      7165 0.1940       20.36    16.775538
+    upal_11.json  Pre-IA Orbis Tertius       196 0.5816       15.06     0.615887
+puntocero45.json  Pre-IA    Punto Cero      8923 0.1868       15.41    18.168676
+    upal_12.json  Pre-IA Orbis Tertius      4705 0.1945       27.46    14.007562
+..........................................................................................
+
+>>> SECCIÓN: OBJETIVOS
+------------------
+COMPARATIVA POR REVISTA Y ERA (DENSIDAD Y RIQUEZA):
+                     S_Density              S_TTR          S_Std     
+                          mean       std     mean      std  mean  std
+Revista       Era                                                    
+Orbis Tertius Pre-IA  0.026453  0.030178  0.93105  0.09751   0.0  0.0
+Punto Cero    Pre-IA  0.017927       NaN  1.00000      NaN   0.0  NaN
+
+VARIACIÓN DE PESO ESTRUCTURAL (Post-IA vs Pre-IA):
+Revista: Orbis Tertius (Datos insuficientes).
+Revista: Punto Cero (Datos insuficientes).
+
+TABLA RESUMEN GLOBAL: SECCIÓN OBJETIVOS
+----------------------------------------
+Error: No se encontraron datos para ambas eras en esta sección.
+
+================================================================================
+DESGLOSE INDIVIDUAL DE DOCUMENTOS (Sección Objetivos):
+         Archivo    Era           Rev  Palabras    TTR  Var_Sintax  %_del_Total
+puntocero34.json Pre-IA    Punto Cero         4 1.0000         0.0     0.017927
+     upal_1.json Pre-IA Orbis Tertius        29 0.8621         0.0     0.047792
+     upal_7.json Pre-IA Orbis Tertius         2 1.0000         0.0     0.005114
+..........................................................................................
+
+>>> SECCIÓN: CASO
+--------
+COMPARATIVA POR REVISTA Y ERA (DENSIDAD Y RIQUEZA):
+                      S_Density             S_TTR              S_Std          
+                           mean       std    mean       std     mean       std
+Revista       Era                                                             
+Busqueda      Post-IA  4.620754       NaN  0.2600       NaN  37.6100       NaN
+Orbis Tertius Pre-IA   2.970522  2.499306  0.4359  0.134664  27.2425  3.587714
+
+VARIACIÓN DE PESO ESTRUCTURAL (Post-IA vs Pre-IA):
+Revista: Busqueda
+  * Cambio en Peso Relativo: +nan% del total del artículo.
+  * Variación de Riqueza (TTR): +nan%.
+Revista: Orbis Tertius
+  * Cambio en Peso Relativo: +nan% del total del artículo.
+  * Variación de Riqueza (TTR): +nan%.
+
+TABLA RESUMEN GLOBAL: SECCIÓN CASO
+----------------------------------------
+Métrica                   |     Pre-IA |    Post-IA |       Diff | Cambio %
+---------------------------------------------------------------------------
+TTR (Riqueza)             |     0.4359 |     0.2600 |    -0.1759 |  -40.35%
+Std (Sintaxis)            |    27.2425 |    37.6100 |   +10.3675 |  +38.06%
+Peso Estructural          |     2.9705% |     4.6208% |    +1.6502 |  +55.55%
+
+================================================================================
+DESGLOSE INDIVIDUAL DE DOCUMENTOS (Sección Caso):
+     Archivo     Era           Rev  Palabras    TTR  Var_Sintax  %_del_Total
+ busq54.json Post-IA      Busqueda      2608 0.2600       37.61     4.620754
+ upal_2.json  Pre-IA Orbis Tertius      1389 0.3938       25.14     4.530628
+ upal_5.json  Pre-IA Orbis Tertius       565 0.4549       27.25     1.318245
+ upal_7.json  Pre-IA Orbis Tertius       161 0.6087       24.29     0.411670
+upal_11.json  Pre-IA Orbis Tertius      1789 0.2862       32.29     5.621543
+..........................................................................................
+
+>>> SECCIÓN: RECOMENDACION
+--------------------------
+COMPARATIVA POR REVISTA Y ERA (DENSIDAD Y RIQUEZA):
+                      S_Density               S_TTR                S_Std           
+                           mean       std      mean       std       mean        std
+Revista       Era                                                                  
+Busqueda      Post-IA  0.939214  0.820797  0.528667  0.113953  17.516667  11.138592
+              Pre-IA   0.504818       NaN  0.467700       NaN  28.930000        NaN
+Orbis Tertius Post-IA  0.733413       NaN  0.452200       NaN  20.200000        NaN
+              Pre-IA   1.496796  0.584361  0.395400  0.095927  27.390000  11.051057
+
+VARIACIÓN DE PESO ESTRUCTURAL (Post-IA vs Pre-IA):
+Revista: Busqueda
+  * Cambio en Peso Relativo: +0.43% del total del artículo.
+  * Variación de Riqueza (TTR): +13.04%.
+Revista: Orbis Tertius
+  * Cambio en Peso Relativo: -0.76% del total del artículo.
+  * Variación de Riqueza (TTR): +14.37%.
+
+TABLA RESUMEN GLOBAL: SECCIÓN RECOMENDACION
+----------------------------------------
+Métrica                   |     Pre-IA |    Post-IA |       Diff | Cambio %
+---------------------------------------------------------------------------
+TTR (Riqueza)             |     0.4099 |     0.5096 |    +0.0997 |  +24.32%
+Std (Sintaxis)            |    27.6980 |    18.1875 |    -9.5105 |  -34.34%
+Peso Estructural          |     1.2984% |     0.8878% |    -0.4106 |  -31.63%
+
+================================================================================
+DESGLOSE INDIVIDUAL DE DOCUMENTOS (Sección Recomendacion):
+     Archivo     Era           Rev  Palabras    TTR  Var_Sintax  %_del_Total
+upal_14.json Post-IA Orbis Tertius       387 0.4522       20.20     0.733413
+ busq54.json Post-IA      Busqueda       448 0.4598       29.05     0.793749
+ busq57.json Post-IA      Busqueda       103 0.6602        6.82     0.200874
+ busq58.json Post-IA      Busqueda      1028 0.4660       16.68     1.823018
+ upal_2.json  Pre-IA Orbis Tertius       207 0.5314       25.47     0.675191
+ upal_3.json  Pre-IA Orbis Tertius       793 0.3607       20.55     1.494366
+ busq52.json  Pre-IA      Busqueda       263 0.4677       28.93     0.504818
+ upal_5.json  Pre-IA Orbis Tertius       788 0.3820       43.55     1.838544
+ upal_7.json  Pre-IA Orbis Tertius       774 0.3075       19.99     1.979084
+..........................................................................................
+
+
+--- ANÁLISIS DE DENSIDAD BIBLIOGRÁFICA ---
+Peso relativo medio de Referencias (% del total del paper):
+Era             Post-IA    Pre-IA
+Revista                          
+Busqueda       7.228267  5.034370
+Orbis Tertius  8.896655  6.393174
+Punto Cero     9.686612  6.316315
+
+LISTADO DE COORDENADAS (POSICIÓN EXACTA EN EL BINGO):
+Este listado identifica cada punto del gráfico por su ID de archivo:
+              ID     Era    TTR  Std_Sent  IA_Score
+    upal_17.json Post-IA 0.1248     23.47  7.822149
+    upal_15.json Post-IA 0.1368     27.51  6.691065
+    upal_14.json Post-IA 0.1150     28.77  6.500275
+     busq51.json  Pre-IA 0.1226     26.21  6.308247
+puntocero48.json Post-IA 0.1366     19.92  6.282010
+     busq58.json Post-IA 0.1260     22.33  6.135840
+    upal_10.json  Pre-IA 0.1317     36.84  6.088891
+puntocero49.json Post-IA 0.1389     20.13  6.052217
+    upal_16.json Post-IA 0.1150     29.17  5.416880
+    upal_18.json Post-IA 0.1390     20.62  5.373036
+puntocero51.json Post-IA 0.1474     17.41  5.349161
+     upal_6.json  Pre-IA 0.0935     31.51  5.325957
+     upal_4.json  Pre-IA 0.0863     29.90  5.242361
+     busq56.json Post-IA 0.1188     24.17  5.151320
+puntocero36.json  Pre-IA 0.1546     23.00  4.995394
+    upal_11.json  Pre-IA 0.1521     27.94  4.807692
+puntocero34.json  Pre-IA 0.1795     25.01  4.750594
+     busq54.json Post-IA 0.1218     25.35  4.677451
+     upal_9.json  Pre-IA 0.1850     34.17  4.566021
+puntocero50.json Post-IA 0.1151     18.26  4.521332
+puntocero46.json Post-IA 0.1546     20.44  4.444574
+puntocero45.json  Pre-IA 0.1265     19.81  4.377749
+    upal_12.json  Pre-IA 0.1415     25.01  4.346661
+puntocero38.json  Pre-IA 0.1635     22.19  4.253936
+puntocero43.json  Pre-IA 0.1251     22.22  4.250152
+     busq55.json Post-IA 0.1350     32.07  4.179684
+     busq53.json  Pre-IA 0.1461     22.01  4.166406
+     upal_1.json  Pre-IA 0.1067     25.74  4.070601
+puntocero47.json Post-IA 0.1318     18.08  4.031570
+puntocero35.json  Pre-IA 0.1176     24.04  4.021239
+     busq57.json Post-IA 0.1122     30.59  4.017474
+puntocero42.json  Pre-IA 0.1376     23.67  3.934651
+    upal_13.json Post-IA 0.1425     30.79  3.741793
+     upal_5.json  Pre-IA 0.1478     27.71  3.733084
+     busq52.json  Pre-IA 0.1158     34.57  3.493416
+     busq49.json  Pre-IA 0.1145     25.88  3.484321
+     upal_3.json  Pre-IA 0.1348     26.00  3.467380
+puntocero40.json  Pre-IA 0.1511     22.76  3.457263
+puntocero44.json  Pre-IA 0.1302     19.81  3.441736
+puntocero39.json  Pre-IA 0.1479     25.97  3.280302
+     upal_2.json  Pre-IA 0.1693     29.87  2.870376
+     upal_8.json  Pre-IA 0.1533     21.31  2.798261
+     upal_7.json  Pre-IA 0.1496     27.75  2.505817
+puntocero41.json  Pre-IA 0.1745     25.33  2.457523
+
+--- CORRELACIONES DEL BINGO (RIQUEZA VS SINTAXIS) ---
+               TTR  Std_Sent  IA_Score
+TTR       1.000000 -0.100527 -0.313420
+Std_Sent -0.100527  1.000000 -0.030507
+IA_Score -0.313420 -0.030507  1.000000
+
+LISTADO DE COORDENADAS (POSICIÓN EN EL BINGO):
+              ID     Era    TTR  Std_Sent  IA_Score
+    upal_17.json Post-IA 0.1248     23.47  7.822149
+    upal_15.json Post-IA 0.1368     27.51  6.691065
+    upal_14.json Post-IA 0.1150     28.77  6.500275
+     busq51.json  Pre-IA 0.1226     26.21  6.308247
+puntocero48.json Post-IA 0.1366     19.92  6.282010
+     busq58.json Post-IA 0.1260     22.33  6.135840
+    upal_10.json  Pre-IA 0.1317     36.84  6.088891
+puntocero49.json Post-IA 0.1389     20.13  6.052217
+    upal_16.json Post-IA 0.1150     29.17  5.416880
+    upal_18.json Post-IA 0.1390     20.62  5.373036
+puntocero51.json Post-IA 0.1474     17.41  5.349161
+     upal_6.json  Pre-IA 0.0935     31.51  5.325957
+     upal_4.json  Pre-IA 0.0863     29.90  5.242361
+     busq56.json Post-IA 0.1188     24.17  5.151320
+puntocero36.json  Pre-IA 0.1546     23.00  4.995394
+    upal_11.json  Pre-IA 0.1521     27.94  4.807692
+puntocero34.json  Pre-IA 0.1795     25.01  4.750594
+     busq54.json Post-IA 0.1218     25.35  4.677451
+     upal_9.json  Pre-IA 0.1850     34.17  4.566021
+puntocero50.json Post-IA 0.1151     18.26  4.521332
+puntocero46.json Post-IA 0.1546     20.44  4.444574
+puntocero45.json  Pre-IA 0.1265     19.81  4.377749
+    upal_12.json  Pre-IA 0.1415     25.01  4.346661
+puntocero38.json  Pre-IA 0.1635     22.19  4.253936
+puntocero43.json  Pre-IA 0.1251     22.22  4.250152
+     busq55.json Post-IA 0.1350     32.07  4.179684
+     busq53.json  Pre-IA 0.1461     22.01  4.166406
+     upal_1.json  Pre-IA 0.1067     25.74  4.070601
+puntocero47.json Post-IA 0.1318     18.08  4.031570
+puntocero35.json  Pre-IA 0.1176     24.04  4.021239
+     busq57.json Post-IA 0.1122     30.59  4.017474
+puntocero42.json  Pre-IA 0.1376     23.67  3.934651
+    upal_13.json Post-IA 0.1425     30.79  3.741793
+     upal_5.json  Pre-IA 0.1478     27.71  3.733084
+     busq52.json  Pre-IA 0.1158     34.57  3.493416
+     busq49.json  Pre-IA 0.1145     25.88  3.484321
+     upal_3.json  Pre-IA 0.1348     26.00  3.467380
+puntocero40.json  Pre-IA 0.1511     22.76  3.457263
+puntocero44.json  Pre-IA 0.1302     19.81  3.441736
+puntocero39.json  Pre-IA 0.1479     25.97  3.280302
+     upal_2.json  Pre-IA 0.1693     29.87  2.870376
+     upal_8.json  Pre-IA 0.1533     21.31  2.798261
+     upal_7.json  Pre-IA 0.1496     27.75  2.505817
+puntocero41.json  Pre-IA 0.1745     25.33  2.457523
+
+6. ANÁLISIS DE LA HUELLA DIGITAL IA (IA_SCORE)
+----------------------------------------
+Interpretación: El IA_Score mide la frecuencia de muletillas estructurales de LLMs por cada 1000 palabras.
+Crecimiento global del Índice de Sospecha: 29.92%
+Era
+Post-IA    5.316931
+Pre-IA     4.092446
+
+
+==========================================================================================
+7. AUDITORÍA DETALLADA DE INDICADORES DE ESCRITURA IA
+==========================================================================================
+Este desglose analiza qué marcadores específicos del diccionario IA están apareciendo,
+en qué frecuencia y cómo evolucionan entre eras.
+
+7.1. TOP 15 INDICADORES MÁS USADOS POR ERA
+--------------------------------------------------
+
+ERA: Pre-IA
+                 Frec_Absoluta  %_Uso_Relativo
+Indicador                                     
+además                     669           18.90
+no solo                    457           12.91
+esencial                   282            7.97
+por lo tanto               241            6.81
+en este sentido            215            6.07
+por otro lado              207            5.85
+asimismo                   206            5.82
+sino también               182            5.14
+diversidad                 178            5.03
+integral                   175            4.94
+potencial                  158            4.46
+complejo                   155            4.38
+no obstante                150            4.24
+significativo              134            3.79
+con respecto a             131            3.70
+
+ERA: Post-IA
+                 Frec_Absoluta  %_Uso_Relativo
+Indicador                                     
+además                     607           19.35
+esencial                   312            9.95
+no solo                    275            8.77
+asimismo                   231            7.36
+potencial                  212            6.76
+integral                   190            6.06
+por otro lado              188            5.99
+diversidad                 185            5.90
+significativo              174            5.55
+complejo                   139            4.43
+en este sentido            135            4.30
+no obstante                130            4.14
+por lo tanto               123            3.92
+crucial                    120            3.83
+sino también               116            3.70
+
+7.2. EVOLUCIÓN DE CATEGORÍAS DE INDICADORES
+--------------------------------------------------
+Categoria  Adjetivacion_Vacia  Estructuras_Humanizadas  Transiciones_LLM
+Era                                                                     
+Post-IA                  2202                      114              2178
+Pre-IA                   1750                      128              2746
+
+7.3. DOCUMENTOS CON MAYOR USO DE 'ADJETIVACIÓN VACÍA' (Sospecha Alta)
+Archivo           Era    
+upal_17.json      Post-IA    256
+upal_15.json      Post-IA    248
+upal_14.json      Post-IA    235
+busq58.json       Post-IA    183
+upal_6.json       Pre-IA     166
+busq51.json       Pre-IA     157
+upal_16.json      Post-IA    152
+puntocero48.json  Post-IA    137
+upal_4.json       Pre-IA     116
+busq56.json       Post-IA    115
+DISTRIBUCIÓN GAUSSIANA | Revista: Busqueda | Métrica: TTR | Era: Pre-IA
+  > Media (mu): 0.1247 | Desv. Est (std): 0.0127
+DISTRIBUCIÓN GAUSSIANA | Revista: Busqueda | Métrica: TTR | Era: Post-IA
+  > Media (mu): 0.1228 | Desv. Est (std): 0.0076
+DISTRIBUCIÓN GAUSSIANA | Revista: Punto Cero | Métrica: TTR | Era: Pre-IA
+  > Media (mu): 0.1462 | Desv. Est (std): 0.0197
+DISTRIBUCIÓN GAUSSIANA | Revista: Punto Cero | Métrica: TTR | Era: Post-IA
+  > Media (mu): 0.1374 | Desv. Est (std): 0.0124
+DISTRIBUCIÓN GAUSSIANA | Revista: Orbis Tertius | Métrica: TTR | Era: Pre-IA
+  > Media (mu): 0.1376 | Desv. Est (std): 0.0282
+DISTRIBUCIÓN GAUSSIANA | Revista: Orbis Tertius | Métrica: TTR | Era: Post-IA
+  > Media (mu): 0.1288 | Desv. Est (std): 0.0112
+DISTRIBUCIÓN GAUSSIANA | Revista: Busqueda | Métrica: IA_Score | Era: Pre-IA
+  > Media (mu): 4.3631 | Desv. Est (std): 1.1566
+DISTRIBUCIÓN GAUSSIANA | Revista: Busqueda | Métrica: IA_Score | Era: Post-IA
+  > Media (mu): 4.8324 | Desv. Est (std): 0.7635
+DISTRIBUCIÓN GAUSSIANA | Revista: Punto Cero | Métrica: IA_Score | Era: Pre-IA
+  > Media (mu): 3.9291 | Desv. Est (std): 0.6926
+DISTRIBUCIÓN GAUSSIANA | Revista: Punto Cero | Métrica: IA_Score | Era: Post-IA
+  > Media (mu): 5.1135 | Desv. Est (std): 0.8437
+DISTRIBUCIÓN GAUSSIANA | Revista: Orbis Tertius | Métrica: IA_Score | Era: Pre-IA
+  > Media (mu): 4.1519 | Desv. Est (std): 1.0721
+DISTRIBUCIÓN GAUSSIANA | Revista: Orbis Tertius | Métrica: IA_Score | Era: Post-IA
+  > Media (mu): 5.9242 | Desv. Est (std): 1.2810
+DISTRIBUCIÓN GAUSSIANA | Revista: Busqueda | Métrica: Std_Sent | Era: Pre-IA
+  > Media (mu): 27.1675 | Desv. Est (std): 4.5818
+DISTRIBUCIÓN GAUSSIANA | Revista: Busqueda | Métrica: Std_Sent | Era: Post-IA
+  > Media (mu): 26.9020 | Desv. Est (std): 3.7706
+DISTRIBUCIÓN GAUSSIANA | Revista: Punto Cero | Métrica: Std_Sent | Era: Pre-IA
+  > Media (mu): 23.0736 | Desv. Est (std): 1.9408
+DISTRIBUCIÓN GAUSSIANA | Revista: Punto Cero | Métrica: Std_Sent | Era: Post-IA
+  > Media (mu): 19.0400 | Desv. Est (std): 1.1626
+DISTRIBUCIÓN GAUSSIANA | Revista: Orbis Tertius | Métrica: Std_Sent | Era: Pre-IA
+  > Media (mu): 28.6458 | Desv. Est (std): 4.0165
+DISTRIBUCIÓN GAUSSIANA | Revista: Orbis Tertius | Métrica: Std_Sent | Era: Post-IA
+  > Media (mu): 26.7217 | Desv. Est (std): 3.5395
+--- ESTADÍSTICAS DE MIMETIZACIÓN POR SECCIÓN (S_TTR) ---
+      Seccion     Era     mean      std      skew
+     Abstract Post-IA 0.452012 0.036955 -0.090590
+     Abstract  Pre-IA 0.457785 0.055704  0.216393
+         Caso Post-IA 0.260000      NaN       NaN
+         Caso  Pre-IA 0.435900 0.134664  0.474253
+   Conclusion Post-IA 0.314088 0.041894 -0.036472
+   Conclusion  Pre-IA 0.348311 0.070382  0.253463
+    Contenido Post-IA 0.173647 0.033099  0.672440
+    Contenido  Pre-IA 0.173996 0.038061 -0.076318
+    Discusion Post-IA 0.273913 0.071226  0.236836
+    Discusion  Pre-IA 0.352790 0.097164 -0.068892
+ Introduccion Post-IA 0.285388 0.033148 -0.260982
+ Introduccion  Pre-IA 0.310485 0.058021  0.463671
+        Marco Post-IA 0.345590 0.098769 -0.291485
+        Marco  Pre-IA 0.254093 0.076059  0.863192
+      Metodos Post-IA 0.282288 0.077952  1.137448
+      Metodos  Pre-IA 0.312735 0.112818  0.659267
+    Objetivos  Pre-IA 0.954033 0.079617 -1.732051
+Recomendacion Post-IA 0.509550 0.100592  1.981094
+Recomendacion  Pre-IA 0.409860 0.089146  0.456387
+  Referencias Post-IA 0.415759 0.032071 -0.405959
+  Referencias  Pre-IA 0.453389 0.053346  0.414992
+    Resultado Post-IA 0.231494 0.048737 -0.141501
+    Resultado  Pre-IA 0.288218 0.123811  1.330828
+      Resumen Post-IA 0.380029 0.027438 -0.280650
+      Resumen  Pre-IA 0.400815 0.046101 -0.611969
+       Titulo Post-IA 0.595982 0.084034 -0.252027
+       Titulo  Pre-IA 0.592941 0.099687 -0.578222
+
+--- ANÁLISIS SINTÁCTICO DE SECCIONES (S_TTR) ---
+Cambio en la forma de la distribución (Mimetización):
+      Seccion     Era     mean      std      skew
+     Abstract Post-IA 0.452012 0.036955 -0.090590
+     Abstract  Pre-IA 0.457785 0.055704  0.216393
+         Caso Post-IA 0.260000      NaN       NaN
+         Caso  Pre-IA 0.435900 0.134664  0.474253
+   Conclusion Post-IA 0.314088 0.041894 -0.036472
+   Conclusion  Pre-IA 0.348311 0.070382  0.253463
+    Contenido Post-IA 0.173647 0.033099  0.672440
+    Contenido  Pre-IA 0.173996 0.038061 -0.076318
+    Discusion Post-IA 0.273913 0.071226  0.236836
+    Discusion  Pre-IA 0.352790 0.097164 -0.068892
+ Introduccion Post-IA 0.285388 0.033148 -0.260982
+ Introduccion  Pre-IA 0.310485 0.058021  0.463671
+        Marco Post-IA 0.345590 0.098769 -0.291485
+        Marco  Pre-IA 0.254093 0.076059  0.863192
+      Metodos Post-IA 0.282288 0.077952  1.137448
+      Metodos  Pre-IA 0.312735 0.112818  0.659267
+    Objetivos  Pre-IA 0.954033 0.079617 -1.732051
+Recomendacion Post-IA 0.509550 0.100592  1.981094
+Recomendacion  Pre-IA 0.409860 0.089146  0.456387
+  Referencias Post-IA 0.415759 0.032071 -0.405959
+  Referencias  Pre-IA 0.453389 0.053346  0.414992
+    Resultado Post-IA 0.231494 0.048737 -0.141501
+    Resultado  Pre-IA 0.288218 0.123811  1.330828
+      Resumen Post-IA 0.380029 0.027438 -0.280650
+      Resumen  Pre-IA 0.400815 0.046101 -0.611969
+       Titulo Post-IA 0.595982 0.084034 -0.252027
+       Titulo  Pre-IA 0.592941 0.099687 -0.578222
+
+--- ESTADÍSTICAS DE MIMETIZACIÓN POR SECCIÓN (S_Std) ---
+      Seccion     Era      mean       std      skew
+     Abstract Post-IA 20.504118  4.494294  0.646355
+     Abstract  Pre-IA 23.340370  6.579785  0.027561
+         Caso Post-IA 37.610000       NaN       NaN
+         Caso  Pre-IA 27.242500  3.587714  1.350725
+   Conclusion Post-IA 21.558235 10.083410  1.175309
+   Conclusion  Pre-IA 23.690370  7.797956  0.561220
+    Contenido Post-IA 25.886471  5.356845  0.608929
+    Contenido  Pre-IA 27.958889  5.459368  1.417860
+    Discusion Post-IA 22.179333  7.107593  1.156177
+    Discusion  Pre-IA 21.471429  7.438253  1.589002
+ Introduccion Post-IA 24.336471  7.177492  0.895115
+ Introduccion  Pre-IA 25.154074  9.126921  0.841841
+        Marco Post-IA 25.211000 15.303664  2.074447
+        Marco  Pre-IA 24.527143  8.440381  1.385794
+      Metodos Post-IA 21.755294  6.311420  0.559385
+      Metodos  Pre-IA 22.842609  7.245002  0.348250
+    Objetivos  Pre-IA  0.000000  0.000000  0.000000
+Recomendacion Post-IA 18.187500  9.193053 -0.156579
+Recomendacion  Pre-IA 27.698000  9.595245  1.486180
+  Referencias Post-IA  8.117059  1.365480  0.057362
+  Referencias  Pre-IA  8.424074  2.069493  0.071987
+    Resultado Post-IA 23.886471 10.384440  1.760310
+    Resultado  Pre-IA 22.951364  9.972205  0.776168
+      Resumen Post-IA 20.425294  5.751300  0.208717
+      Resumen  Pre-IA 23.561111  7.807466  0.389391
+       Titulo Post-IA 30.322941 32.350576  1.663650
+       Titulo  Pre-IA 19.272593 13.841485  0.988958
+
+--- ANÁLISIS SINTÁCTICO DE SECCIONES (S_Std) ---
+Cambio en la forma de la distribución (Mimetización):
+      Seccion     Era      mean       std      skew
+     Abstract Post-IA 20.504118  4.494294  0.646355
+     Abstract  Pre-IA 23.340370  6.579785  0.027561
+         Caso Post-IA 37.610000       NaN       NaN
+         Caso  Pre-IA 27.242500  3.587714  1.350725
+   Conclusion Post-IA 21.558235 10.083410  1.175309
+   Conclusion  Pre-IA 23.690370  7.797956  0.561220
+    Contenido Post-IA 25.886471  5.356845  0.608929
+    Contenido  Pre-IA 27.958889  5.459368  1.417860
+    Discusion Post-IA 22.179333  7.107593  1.156177
+    Discusion  Pre-IA 21.471429  7.438253  1.589002
+ Introduccion Post-IA 24.336471  7.177492  0.895115
+ Introduccion  Pre-IA 25.154074  9.126921  0.841841
+        Marco Post-IA 25.211000 15.303664  2.074447
+        Marco  Pre-IA 24.527143  8.440381  1.385794
+      Metodos Post-IA 21.755294  6.311420  0.559385
+      Metodos  Pre-IA 22.842609  7.245002  0.348250
+    Objetivos  Pre-IA  0.000000  0.000000  0.000000
+Recomendacion Post-IA 18.187500  9.193053 -0.156579
+Recomendacion  Pre-IA 27.698000  9.595245  1.486180
+  Referencias Post-IA  8.117059  1.365480  0.057362
+  Referencias  Pre-IA  8.424074  2.069493  0.071987
+    Resultado Post-IA 23.886471 10.384440  1.760310
+    Resultado  Pre-IA 22.951364  9.972205  0.776168
+      Resumen Post-IA 20.425294  5.751300  0.208717
+      Resumen  Pre-IA 23.561111  7.807466  0.389391
+       Titulo Post-IA 30.322941 32.350576  1.663650
+       Titulo  Pre-IA 19.272593 13.841485  0.988958
+
+
+
+--- FIN DEL REPORTE ---
